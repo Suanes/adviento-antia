@@ -241,3 +241,45 @@ footer {
     line-height: 1.7;
 }
 
+
+/* CUENTA ATRÁS Y ESTADO DE CADA DÍA */
+.cuenta-atras {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 10px 16px;
+    border: 1px solid #e8c6d1;
+    border-radius: 999px;
+    background: #fffaf8;
+    color: #a64f70;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+}
+
+.dia {
+    padding: 10px 5px;
+    min-width: 0;
+}
+
+.estado-dia {
+    max-width: 100%;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    line-height: 1.3;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+}
+
+.dia.bloqueado .estado-dia {
+    color: #98717e;
+}
+
+.dia.desbloqueado .estado-dia {
+    color: #98717e;
+}
+
+@media (max-width: 500px) {
+    .estado-dia { font-size: 9px; }
+    .cuenta-atras { font-size: 12px; }
+}
