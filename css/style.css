@@ -1,0 +1,243 @@
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #f8e9ed, #fff7f0);
+    color: #713e50;
+    padding: 40px 20px;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.contenedor {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.etiqueta {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #b4778c;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(32px, 6vw, 52px);
+    color: #a64f70;
+    margin-bottom: 15px;
+}
+
+.subtitulo {
+    font-size: 17px;
+    color: #98717e;
+}
+
+.decoracion {
+    font-size: 35px;
+    margin: 25px 0;
+    color: #c58b9f;
+}
+
+/* CALENDARIO */
+
+.calendario {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 35px auto;
+}
+
+footer {
+    margin-top: 40px;
+    font-size: 13px;
+    color: #ad8291;
+}
+
+/* ADAPTACIÓN A MÓVILES */
+
+@media (max-width: 500px) {
+    body {
+        padding: 30px 15px;
+    }
+
+    .calendario {
+        gap: 10px;
+    }
+}
+/* CASILLAS DEL CALENDARIO */
+.dia {
+    aspect-ratio: 1 / 1;
+    border: 1px solid #e8c6d1;
+    border-radius: 15px;
+    background: #fffaf8;
+    color: #a64f70;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-family: Georgia, serif;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.dia:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px #a64f7025;
+}
+
+.numero {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.icono {
+    font-size: 23px;
+}
+
+.dia.bloqueado {
+    background: #f1e4e7;
+    color: #b99aa5;
+    border-style: dashed;
+}
+
+.dia.desbloqueado {
+    background: linear-gradient(145deg, #fffaf8, #fce8ed);
+    border-color: #d9a5b6;
+}
+
+/* AJUSTES PARA MÓVILES */
+@media (max-width: 500px) {
+    .calendario {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+    }
+
+    .dia {
+        border-radius: 12px;
+    }
+
+    .numero {
+        font-size: 23px;
+    }
+}
+
+/* VENTANA DE REGALOS */
+.ventana-oculta {
+    display: none;
+}
+
+#ventana-regalo {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(61, 32, 43, 0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    backdrop-filter: blur(5px);
+}
+
+#ventana-regalo.ventana-oculta {
+    display: none;
+}
+
+.contenido-ventana {
+    position: relative;
+    width: 100%;
+    max-width: 430px;
+    background: #fffaf8;
+    border: 2px solid #e8c6d1;
+    border-radius: 22px;
+    padding: 45px 25px 35px;
+    text-align: center;
+    box-shadow: 0 15px 50px #00000030;
+    animation: aparecer 0.3s ease;
+}
+
+.cerrar {
+    position: absolute;
+    top: 12px;
+    right: 17px;
+    border: none;
+    background: none;
+    color: #a64f70;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.regalo-icono {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.contenido-ventana h2 {
+    color: #a64f70;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.contenido-ventana p {
+    color: #80616d;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* CONTENIDO DE LOS REGALOS */
+.regalo-contenido {
+    margin-top: 10px;
+}
+
+/* ESTILO DE LAS CARTAS */
+.carta-regalo {
+    background: #fff3f3;
+    border-left: 3px solid #d9a5b6;
+    border-radius: 5px 12px 12px 5px;
+    padding: 18px;
+    color: #80616d;
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: left;
+    white-space: pre-line;
+}
+
+/* AVISOS DE CONTENIDO */
+.aviso-regalo {
+    color: #98717e;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+/* RETOS */
+.reto-regalo {
+    background: #f8e9ed;
+    border-radius: 14px;
+    padding: 18px;
+    color: #8c4e65;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
