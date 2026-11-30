@@ -23,14 +23,11 @@ Disfruta del primer día y no intentes mirar los siguientes, que no puedes. 👀
 ¡Nos vemos mañana! ❤️`
     },
     {
-        dia: 2, tipo: "stardew", titulo: "Un día en Pueblo Pelícano",
-        contenido: `Hoy toca desconectar un ratito y viajar mentalmente a Stardew Valley.
-
-Imagínate que hoy no hay prisas, ni tareas pendientes, ni nada que resolver: solo una tarde tranquila, pasear por el pueblo, recoger alguna cosilla y acabar el día viendo cómo se pone el sol.
-
-Tu pequeña misión de hoy: elegir qué harías primero si tuvieras una tarde libre en Stardew. ¿Irías a la playa, a las minas, a pescar o te quedarías cuidando la granja?
-
-No hay respuesta incorrecta. Bueno, salvo olvidarte de regar los cultivos. Eso sí que es grave. 🌱`
+        dia: 2, tipo: "foto", titulo: "¡Nuevo Wallpaper desbloqueado!",
+        contenido: `Nosotros en Stardew Valley.
+        Sé que es to cutre pero está bonico 😽`,
+        archivo: "assets/img/wallpaper-stardewvalley.png", // Añade aquí: "assets/img/wallpaper-stardewvalley.png"
+        // textoArchivo: "Wallpaper de nosotros rollo Stardew Valley."
     },
     {
         dia: 3, tipo: "audio", titulo: "Un ratito de mi voz",
@@ -62,12 +59,12 @@ Y seguro que se me ocurrirán más. Esto no es una lista cerrada, ni mucho menos
     },
     {
         dia: 6, tipo: "musica", titulo: "Una canción para escuchar",
-        contenido: `Hoy me he puesto a escuchar un poquito más de Cruz Cafuné para encontrar una canción que tuviera algo que ver con nosotros.
+        contenido: `Me he puesto a escuchar al Cruzzi porque sé que te encanta y he encontrado una to antigua que me recuerda a nosotros.
 
-He elegido «Cuenta Conmigo». Me gusta esa mezcla de cariño y de echar de menos a alguien que todavía está lejos. No hace falta buscarle mil significados: simplemente me apetecía compartirla contigo.
+«Cuenta Conmigo». Te confieso que no me gusta mucho Cruz Cafuné pero esta canción me ha gustado porque dice cosas que me recuerda a nosotros y simplemente me apetecía compartirla contigo.
 
-Ponte cómoda, dale al play y dime qué te transmite a ti. 🎧`,
-        url: "https://www.youtube.com/results?search_query=Cruz+Cafun%C3%A9+Cuenta+Conmigo",
+Dime qué te transmite a ti. 🎧`,
+        url: "https://youtu.be/YdPTVXUo_-c",
         textoEnlace: "Escuchar «Cuenta Conmigo» en YouTube"
     },
     {
