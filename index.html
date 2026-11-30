@@ -1,58 +1,56 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#f8e9ed">
-
+    <meta name="description" content="Una pequeña sorpresa para cada día de diciembre.">
     <title>El Adviento de Antía ❤️</title>
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-
     <main class="contenedor">
+        <header class="cabecera">
+            <p class="etiqueta">UNA PEQUEÑA SORPRESA PARA TI</p>
+            <h1>El Adviento de Antía</h1>
+            <p class="subtitulo">24 días, 24 pequeñas razones para sonreír.</p>
+            <p id="cuenta-atras" class="cuenta-atras" aria-live="polite">Preparando la primera sorpresa…</p>
+            <div class="decoracion" aria-hidden="true">❤️ <span>✦</span> ❤️</div>
+            <p class="instruccion">Cada día se abrirá una nueva ventanita. Las demás tendrán que esperar… 👀</p>
+        </header>
 
-        <p class="etiqueta">UNA PEQUEÑA SORPRESA PARA TI</p>
-
-        <h1>El Adviento de Antía</h1>
-
-        <p class="subtitulo">
-            24 días, 24 pequeñas razones para sonreír.
-        </p>
-
-        <p id="cuenta-atras" class="cuenta-atras" aria-live="polite">Preparando la primera sorpresa…</p>
-
-        <div class="decoracion">❤️ ✨ ❤️</div>
-
-        <section id="calendario" class="calendario">
-            <!-- Aquí aparecerán las 24 casillas -->
+        <section id="calendario" class="calendario" aria-label="Calendario de Adviento">
+            <!-- Las 24 casillas se generan desde js/regalos.js -->
         </section>
 
-        <!-- VENTANA DE LAS SORPRESAS -->
-<div id="ventana-regalo" class="ventana-oculta">
-    <div class="contenido-ventana">
-        <button id="cerrar-ventana" class="cerrar">×</button>
+        <div class="controles">
+            <button id="sonido-toggle" class="sonido-toggle" type="button" aria-pressed="true">
+                <span aria-hidden="true">🔔</span> Sonido activado
+            </button>
+            <p class="nota-sonido">El sonido es opcional y solo se reproduce al abrir una sorpresa.</p>
+        </div>
 
-        <div id="regalo-icono" class="regalo-icono">💌</div>
+        <footer>
+            Hecho con mucho cariño para ti <span aria-hidden="true">❤️</span>
+        </footer>
+    </main>
 
-        <h2 id="regalo-titulo">Título de la sorpresa</h2>
-
-        <div id="regalo-contenido" class="regalo-contenido">
-            Aquí aparecerá el contenido del regalo.
+    <div id="ventana-regalo" class="ventana-oculta" role="dialog" aria-modal="true"
+         aria-labelledby="regalo-titulo" aria-describedby="regalo-contenido">
+        <div class="contenido-ventana">
+            <button id="cerrar-ventana" class="cerrar" type="button" aria-label="Cerrar sorpresa">×</button>
+            <div id="regalo-icono" class="regalo-icono" aria-hidden="true">💌</div>
+            <p id="regalo-dia" class="regalo-dia"></p>
+            <h2 id="regalo-titulo">Título de la sorpresa</h2>
+            <div id="regalo-contenido" class="regalo-contenido"></div>
+            <div id="regalo-extra" class="regalo-extra"></div>
         </div>
     </div>
-</div>
-        <footer>
-            Hecho con mucho cariño para ti ❤️
-        </footer>
 
-    </main>
+    <div id="aviso" class="aviso" role="status" aria-live="polite"></div>
 
     <script src="js/regalos.js"></script>
     <script src="js/main.js"></script>
-
 </body>
 </html>

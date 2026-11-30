@@ -1,150 +1,257 @@
-// Calendario de Adviento de Antía
-// Las fechas se interpretan en la zona horaria de España peninsular.
-// Nota: GitHub Pages es alojamiento estático; el reloj del dispositivo puede manipularse.
+// Calendario de Adviento de Antía — lógica de apertura y contenido.
 const ZONA_HORARIA = "Europe/Madrid";
 const ANIO_CALENDARIO = 2026;
-
 const formatoMadrid = new Intl.DateTimeFormat("en-CA", {
-    timeZone: ZONA_HORARIA,
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit",
-    hour: "2-digit",
-    minute: "2-digit",
-    second: "2-digit",
-    hourCycle: "h23"
+    timeZone: ZONA_HORARIA, year: "numeric", month: "2-digit", day: "2-digit",
+    hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23"
 });
+
+const calendario = document.getElementById("calendario");
+const ventana = document.getElementById("ventana-regalo");
+const contenido = document.getElementById("regalo-contenido");
+const extra = document.getElementById("regalo-extra");
+const aviso = document.getElementById("aviso");
+const botonSonido = document.getElementById("sonido-toggle");
+let sonidoActivado = true;
+let casillaAnterior = null;
+let temporizadorAviso = null;
+let contextoAudio = null;
 
 function obtenerFechaMadrid() {
     const partes = Object.fromEntries(
-        formatoMadrid.formatToParts(new Date()).map(parte => [parte.type, parte.value])
+        formatoMadrid.formatToParts(new Date()).map(p => [p.type, p.value])
     );
-    return {
-        anio: Number(partes.year),
-        mes: Number(partes.month),
-        dia: Number(partes.day),
-        hora: Number(partes.hour),
-        minuto: Number(partes.minute),
-        segundo: Number(partes.second)
-    };
+    return { anio: +partes.year, mes: +partes.month, dia: +partes.day };
 }
 
-// En diciembre, la España peninsular utiliza CET (UTC+1).
+// En diciembre de 2026 Madrid está en CET (UTC+1): cada casilla se abre a las 00:00.
 function instanteDesbloqueo(dia) {
     return Date.UTC(ANIO_CALENDARIO, 11, dia, -1, 0, 0);
 }
-
 function estaDesbloqueado(dia, ahora = Date.now()) {
     return ahora >= instanteDesbloqueo(dia);
 }
-
-function obtenerIcono(tipo) {
-    const iconos = {
-        carta: "💌", musica: "🎵", foto: "📸", reto: "✨",
-        video: "🎬", sorpresa: "🎁", cumple: "🎂"
-    };
-    return iconos[tipo] || "❤️";
+function icono(tipo) {
+    return ({
+        carta: "💌", musica: "🎵", foto: "📸", reto: "✨", video: "🎬",
+        cumple: "🎂", stardew: "🌱", audio: "🎧", pokemon: "💜",
+        fuego: "🔥", inazuma: "⚽", interactivo: "🎲", preguntas: "💭",
+        lista: "🗺️", sorpresa: "🎁"
+    })[tipo] || "❤️";
 }
-
-function formatearTiempo(milisegundos) {
-    const total = Math.max(0, Math.floor(milisegundos / 1000));
-    const dias = Math.floor(total / 86400);
-    const horas = Math.floor((total % 86400) / 3600);
-    const minutos = Math.floor((total % 3600) / 60);
-    const segundos = total % 60;
-    const hh = String(horas).padStart(2, "0");
-    const mm = String(minutos).padStart(2, "0");
-    const ss = String(segundos).padStart(2, "0");
-    return dias > 0 ? `${dias}d ${hh}:${mm}:${ss}` : `${hh}:${mm}:${ss}`;
+function tiempoRestante(ms) {
+    const total = Math.max(0, Math.floor(ms / 1000));
+    const d = Math.floor(total / 86400);
+    const h = Math.floor((total % 86400) / 3600);
+    const m = Math.floor((total % 3600) / 60);
+    const s = total % 60;
+    const reloj = [h, m, s].map(n => String(n).padStart(2, "0")).join(":");
+    return d ? `${d}d ${reloj}` : reloj;
 }
-
+function mostrarAviso(mensaje) {
+    aviso.textContent = mensaje;
+    aviso.classList.add("visible");
+    clearTimeout(temporizadorAviso);
+    temporizadorAviso = setTimeout(() => aviso.classList.remove("visible"), 2300);
+}
+function sonidoApertura() {
+    if (!sonidoActivado) return;
+    try {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContext) return;
+        contextoAudio ||= new AudioContext();
+        if (contextoAudio.state === "suspended") contextoAudio.resume();
+        const ahora = contextoAudio.currentTime;
+        [659.25, 880].forEach((frecuencia, i) => {
+            const oscilador = contextoAudio.createOscillator();
+            const ganancia = contextoAudio.createGain();
+            oscilador.type = "sine";
+            oscilador.frequency.value = frecuencia;
+            ganancia.gain.setValueAtTime(0.0001, ahora + i * 0.09);
+            ganancia.gain.exponentialRampToValueAtTime(0.12, ahora + i * 0.09 + 0.025);
+            ganancia.gain.exponentialRampToValueAtTime(0.0001, ahora + i * 0.09 + 0.32);
+            oscilador.connect(ganancia);
+            ganancia.connect(contextoAudio.destination);
+            oscilador.start(ahora + i * 0.09);
+            oscilador.stop(ahora + i * 0.09 + 0.34);
+        });
+    } catch (error) {
+        // Si el navegador no permite audio, el calendario sigue funcionando con normalidad.
+    }
+}
 function actualizarCalendario() {
     const ahora = Date.now();
     document.querySelectorAll(".dia[data-dia]").forEach(casilla => {
         const dia = Number(casilla.dataset.dia);
-        const regalo = regalos.find(item => item.dia === dia);
         const desbloqueado = estaDesbloqueado(dia, ahora);
-        const icono = casilla.querySelector(".icono");
         const estado = casilla.querySelector(".estado-dia");
-
+        const simbolo = casilla.querySelector(".icono");
         casilla.classList.toggle("desbloqueado", desbloqueado);
         casilla.classList.toggle("bloqueado", !desbloqueado);
-        casilla.disabled = false;
-
-        if (desbloqueado) {
-            icono.textContent = obtenerIcono(regalo.tipo);
-            estado.textContent = "¡Ya disponible!";
-            casilla.setAttribute("aria-label", `Día ${dia}, abrir sorpresa`);
-        } else {
-            icono.textContent = "🔒";
-            estado.textContent = `En ${formatearTiempo(instanteDesbloqueo(dia) - ahora)}`;
-            casilla.setAttribute("aria-label", `Día ${dia}, se desbloquea en ${estado.textContent}`);
-        }
+        simbolo.textContent = desbloqueado ? icono(regalos.find(r => r.dia === dia).tipo) : "🔒";
+        estado.textContent = desbloqueado ? "¡Ya disponible!" : `En ${tiempoRestante(instanteDesbloqueo(dia) - ahora)}`;
+        casilla.setAttribute("aria-label", desbloqueado
+            ? `Día ${dia}, abrir sorpresa`
+            : `Día ${dia}, se abre en ${estado.textContent}`);
     });
 
-    const siguiente = regalos.find(regalo => !estaDesbloqueado(regalo.dia, ahora));
+    const siguiente = regalos.find(r => !estaDesbloqueado(r.dia, ahora));
     const cuenta = document.getElementById("cuenta-atras");
-    if (cuenta) {
-        if (siguiente) {
-            cuenta.textContent = `La próxima sorpresa se abre en ${formatearTiempo(instanteDesbloqueo(siguiente.dia) - ahora)}`;
-        } else {
-            cuenta.textContent = "¡Todas las sorpresas están desbloqueadas! ❤️";
-        }
+    if (siguiente) {
+        cuenta.textContent = `La próxima sorpresa se abre en ${tiempoRestante(instanteDesbloqueo(siguiente.dia) - ahora)}`;
+    } else {
+        cuenta.textContent = "¡Todas las sorpresas están desbloqueadas! ❤️";
     }
 }
-
 function crearCalendario() {
-    const calendario = document.getElementById("calendario");
     calendario.replaceChildren();
-
     regalos.forEach(regalo => {
-        const casilla = document.createElement("button");
-        casilla.type = "button";
-        casilla.className = "dia bloqueado";
-        casilla.dataset.dia = regalo.dia;
-        casilla.innerHTML = `
-            <span class="numero">${regalo.dia}</span>
-            <span class="icono">🔒</span>
-            <span class="estado-dia">Calculando…</span>
-        `;
-        casilla.addEventListener("click", () => {
-            if (estaDesbloqueado(regalo.dia)) abrirRegalo(regalo);
+        const boton = document.createElement("button");
+        boton.type = "button";
+        boton.className = "dia bloqueado";
+        boton.dataset.dia = regalo.dia;
+        const numero = document.createElement("span");
+        numero.className = "numero";
+        numero.textContent = regalo.dia;
+        const simbolo = document.createElement("span");
+        simbolo.className = "icono";
+        simbolo.textContent = "🔒";
+        const estado = document.createElement("span");
+        estado.className = "estado-dia";
+        estado.textContent = "Calculando…";
+        boton.append(numero, simbolo, estado);
+        boton.addEventListener("click", () => {
+            if (!estaDesbloqueado(regalo.dia)) {
+                boton.classList.remove("rechazo");
+                void boton.offsetWidth;
+                boton.classList.add("rechazo");
+                mostrarAviso("¡Esa sorpresa todavía está descansando! 👀");
+                return;
+            }
+            abrirRegalo(regalo, boton);
         });
-        calendario.appendChild(casilla);
+        calendario.appendChild(boton);
     });
     actualizarCalendario();
 }
-
-function abrirRegalo(regalo) {
-    const ventana = document.getElementById("ventana-regalo");
-    const contenido = document.getElementById("regalo-contenido");
-    document.getElementById("regalo-icono").textContent = obtenerIcono(regalo.tipo);
+function agregarParrafos(texto, clase = "") {
+    const bloque = document.createElement("div");
+    if (clase) bloque.className = clase;
+    String(texto || "").split(/\n\s*\n/).forEach(fragmento => {
+        if (!fragmento.trim()) return;
+        const p = document.createElement("p");
+        p.textContent = fragmento.trim();
+        bloque.appendChild(p);
+    });
+    contenido.appendChild(bloque);
+}
+function agregarEnlace(url, texto) {
+    if (!url) return;
+    const enlace = document.createElement("a");
+    enlace.className = "enlace-regalo";
+    enlace.href = url;
+    enlace.target = "_blank";
+    enlace.rel = "noopener noreferrer";
+    enlace.textContent = texto || "Abrir enlace";
+    extra.appendChild(enlace);
+}
+function agregarMedio(regalo) {
+    if (!regalo.archivo) {
+        if (regalo.textoArchivo) {
+            const nota = document.createElement("p");
+            nota.className = "aviso-media";
+            nota.textContent = regalo.textoArchivo;
+            extra.appendChild(nota);
+        }
+        return;
+    }
+    const extension = regalo.archivo.toLowerCase().split(".").pop();
+    let elemento;
+    if (["mp3", "m4a", "ogg", "wav"].includes(extension)) {
+        elemento = document.createElement("audio");
+        elemento.controls = true;
+        elemento.preload = "none";
+    } else if (["mp4", "webm", "mov"].includes(extension)) {
+        elemento = document.createElement("video");
+        elemento.controls = true;
+        elemento.playsInline = true;
+        elemento.preload = "metadata";
+    } else {
+        elemento = document.createElement("img");
+        elemento.alt = "Una sorpresa para ti";
+    }
+    elemento.className = "media-regalo";
+    elemento.src = regalo.archivo;
+    elemento.addEventListener("error", () => {
+        elemento.remove();
+        mostrarAviso("No se ha encontrado ese archivo. Revisa su nombre y ubicación.");
+    }, { once: true });
+    extra.appendChild(elemento);
+}
+function agregarOpciones(opciones) {
+    if (!Array.isArray(opciones) || !opciones.length) return;
+    const grupo = document.createElement("div");
+    grupo.className = "opciones-regalo";
+    const respuesta = document.createElement("p");
+    respuesta.className = "respuesta-opcion";
+    respuesta.setAttribute("aria-live", "polite");
+    opciones.forEach(opcion => {
+        const boton = document.createElement("button");
+        boton.type = "button";
+        boton.className = "boton-regalo secundario";
+        boton.textContent = opcion.texto;
+        boton.addEventListener("click", () => {
+            respuesta.textContent = opcion.respuesta;
+            grupo.querySelectorAll("button").forEach(b => b.classList.remove("seleccionado"));
+            boton.classList.add("seleccionado");
+        });
+        grupo.appendChild(boton);
+    });
+    extra.append(grupo, respuesta);
+}
+function abrirRegalo(regalo, casilla) {
+    casillaAnterior = casilla || null;
+    sonidoApertura();
+    document.getElementById("regalo-icono").textContent = icono(regalo.tipo);
+    document.getElementById("regalo-dia").textContent = `Día ${regalo.dia} · Diciembre 2026`;
     document.getElementById("regalo-titulo").textContent = regalo.titulo;
     contenido.replaceChildren();
+    extra.replaceChildren();
 
-    const texto = document.createElement("p");
-    texto.textContent = regalo.contenido;
-    const clases = {
-        carta: "carta-regalo", reto: "reto-regalo", musica: "aviso-regalo",
-        foto: "aviso-regalo", video: "aviso-regalo", sorpresa: "aviso-regalo", cumple: "carta-regalo"
-    };
-    texto.classList.add(clases[regalo.tipo] || "aviso-regalo");
-    contenido.appendChild(texto);
+    const clase = regalo.tipo === "cumple" ? "cumple-regalo"
+        : ["carta"].includes(regalo.tipo) ? "carta-regalo"
+        : ["reto", "interactivo", "preguntas"].includes(regalo.tipo) ? "reto-regalo"
+        : "tarjeta-regalo";
+    agregarParrafos(regalo.contenido, clase);
+    agregarMedio(regalo);
+    agregarEnlace(regalo.url, regalo.textoEnlace);
+    agregarOpciones(regalo.opciones);
+
     ventana.classList.remove("ventana-oculta");
+    document.getElementById("cerrar-ventana").focus();
+    document.body.classList.add("modal-abierto");
 }
-
 function cerrarRegalo() {
-    document.getElementById("ventana-regalo").classList.add("ventana-oculta");
+    ventana.classList.add("ventana-oculta");
+    document.body.classList.remove("modal-abierto");
+    if (casillaAnterior) casillaAnterior.focus();
 }
-
 document.getElementById("cerrar-ventana").addEventListener("click", cerrarRegalo);
-document.getElementById("ventana-regalo").addEventListener("click", evento => {
-    if (evento.target.id === "ventana-regalo") cerrarRegalo();
+ventana.addEventListener("click", evento => {
+    if (evento.target === ventana) cerrarRegalo();
 });
 document.addEventListener("keydown", evento => {
-    if (evento.key === "Escape") cerrarRegalo();
+    if (evento.key === "Escape" && !ventana.classList.contains("ventana-oculta")) cerrarRegalo();
+});
+botonSonido.addEventListener("click", () => {
+    sonidoActivado = !sonidoActivado;
+    botonSonido.setAttribute("aria-pressed", String(sonidoActivado));
+    botonSonido.innerHTML = sonidoActivado
+        ? '<span aria-hidden="true">🔔</span> Sonido activado'
+        : '<span aria-hidden="true">🔕</span> Sonido desactivado';
+    mostrarAviso(sonidoActivado ? "Sonido activado ❤️" : "Sonido desactivado");
 });
 
 crearCalendario();
-// Actualiza cada segundo el contador y el estado de las casillas.
+actualizarCalendario();
 setInterval(actualizarCalendario, 1000);
