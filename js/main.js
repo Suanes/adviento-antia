@@ -35,8 +35,8 @@ function icono(tipo) {
     return ({
         carta: "💌", musica: "🎵", foto: "📸", reto: "✨", video: "🎬",
         cumple: "🎂", stardew: "🌱", audio: "🎧", pokemon: "💜",
-        fuego: "🔥", inazuma: "⚽", interactivo: "🎲", preguntas: "💭",
-        lista: "🗺️", sorpresa: "🎁"
+        fuego: "🔥", inazuma: "⚡", interactivo: "🎲", preguntas: "💭",
+        lista: "📋", sorpresa: "🎁"
     })[tipo] || "❤️";
 }
 function tiempoRestante(ms) {
@@ -165,28 +165,64 @@ function agregarMedio(regalo) {
         }
         return;
     }
-    const extension = regalo.archivo.toLowerCase().split(".").pop();
+
+    // Detectamos el tipo de archivo por su extensión. Así puedes añadir
+    // imágenes a cualquier día escribiendo únicamente la ruta en "archivo".
+    const rutaArchivo = regalo.archivo;
+    const rutaSinParametros = rutaArchivo.split(/[?#]/)[0];
+    const extension = rutaSinParametros.split(".").pop().toLowerCase();
+
+    const extensionesImagen = ["jpg", "jpeg", "png", "gif", "webp", "avif", "svg", "bmp"];
+    const extensionesAudio = ["mp3", "m4a", "ogg", "wav", "aac", "flac"];
+    const extensionesVideo = ["mp4", "webm", "mov", "m4v", "ogv"];
+
     let elemento;
-    if (["mp3", "m4a", "ogg", "wav"].includes(extension)) {
+    const esImagen = extensionesImagen.includes(extension);
+
+    if (extensionesAudio.includes(extension)) {
         elemento = document.createElement("audio");
         elemento.controls = true;
         elemento.preload = "none";
-    } else if (["mp4", "webm", "mov"].includes(extension)) {
+    } else if (extensionesVideo.includes(extension)) {
         elemento = document.createElement("video");
         elemento.controls = true;
         elemento.playsInline = true;
         elemento.preload = "metadata";
     } else {
+        // Si la extensión no está en las listas, mantenemos el comportamiento
+        // anterior: se tratará como imagen.
         elemento = document.createElement("img");
-        elemento.alt = "Una sorpresa para ti";
+        elemento.alt = regalo.descripcionImagen || "Una sorpresa para ti";
     }
+
     elemento.className = "media-regalo";
-    elemento.src = regalo.archivo;
+    elemento.src = rutaArchivo;
     elemento.addEventListener("error", () => {
         elemento.remove();
+        const botonGuardar = extra.querySelector(".guardar-imagen");
+        if (botonGuardar) botonGuardar.remove();
         mostrarAviso("No se ha encontrado ese archivo. Revisa su nombre y ubicación.");
     }, { once: true });
     extra.appendChild(elemento);
+
+    // Solo las imágenes incluyen el botón de guardado.
+    if (esImagen || elemento.tagName === "IMG") {
+        const botonGuardar = document.createElement("a");
+        botonGuardar.className = "boton-regalo guardar-imagen";
+        botonGuardar.href = rutaArchivo;
+        botonGuardar.download = regalo.nombreDescarga || rutaSinParametros.split("/").pop() || `imagen-dia-${regalo.dia}`;
+        botonGuardar.setAttribute("aria-label", "Guardar esta imagen");
+        botonGuardar.textContent = "❤️ Guardar imagen";
+        extra.appendChild(botonGuardar);
+    }
+
+    // Pie opcional para la imagen, si quieres añadir una pequeña descripción.
+    if ((esImagen || elemento.tagName === "IMG") && regalo.pieArchivo) {
+        const pie = document.createElement("p");
+        pie.className = "pie-media";
+        pie.textContent = regalo.pieArchivo;
+        extra.appendChild(pie);
+    }
 }
 function agregarOpciones(opciones) {
     if (!Array.isArray(opciones) || !opciones.length) return;

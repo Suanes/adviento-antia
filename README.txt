@@ -20,3 +20,27 @@ Si todavía no tienes alguno, déjalo como cadena vacía (`archivo: ""`): no apa
 - El sonido es una pequeña campanita generada al tocar una sorpresa. No hay música automática y se puede desactivar.
 - El enlace musical del día 6 abre una búsqueda de YouTube de «Cruz Cafuné — Cuenta Conmigo» para evitar enlazar una subida no oficial.
 - GitHub Pages es alojamiento estático: el bloqueo es una función de la web, no una protección contra alguien que manipule el reloj o el código.
+
+
+## Añadir una imagen a cualquier día y permitir que Antía la guarde
+
+No tienes que modificar `main.js` ni `index.html`. Abre `js/regalos.js`, busca el día que quieras y añade la propiedad `archivo` con la ruta de la imagen:
+
+    {
+        dia: 5, tipo: "carta", titulo: "Una sorpresa extra",
+        contenido: `Hoy también quería dejarte una imagen.`,
+        archivo: "assets/img/mi-imagen-dia-05.png"
+    },
+
+Al abrir ese regalo, la web detectará que es una imagen y mostrará automáticamente el botón «❤️ Guardar imagen».
+
+Opcionalmente puedes personalizar el nombre del archivo que se descargará y añadir un pie de foto:
+
+    archivo: "assets/img/mi-imagen-dia-05.png",
+    nombreDescarga: "Nuestra-imagen.png",
+    pieArchivo: "Una pequeña descripción debajo de la imagen."
+
+Formatos de imagen reconocidos: JPG, JPEG, PNG, GIF, WEBP, AVIF, SVG y BMP.
+El botón de guardado aparece únicamente cuando el medio es una imagen. Los audios y vídeos mantienen sus reproductores habituales.
+
+**En iPhone:** el botón puede descargar la imagen a Archivos/Descargas, según el navegador y la versión de iOS. Desde ahí se puede compartir y guardar en Fotos. También puede mantener pulsada la imagen para usar la opción de guardar que ofrezca Safari.

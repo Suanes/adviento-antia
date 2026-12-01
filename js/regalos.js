@@ -23,12 +23,14 @@ Disfruta del primer día y no intentes mirar los siguientes, que no puedes. 👀
 ¡Nos vemos mañana! ❤️`
     },
     {
-        dia: 2, tipo: "foto", titulo: "¡Nuevo Wallpaper desbloqueado!",
+        dia: 2, tipo: "stardew", titulo: "¡Nuevo Wallpaper desbloqueado!",
         contenido: `Nosotros en Stardew Valley.
         Sé que es to cutre pero está bonico 😽`,
         archivo: "assets/img/wallpaper-stardewvalley.png", // Añade aquí: "assets/img/wallpaper-stardewvalley.png"
         // textoArchivo: "Wallpaper de nosotros rollo Stardew Valley."
     },
+
+
     {
         dia: 3, tipo: "audio", titulo: "Un ratito de mi voz",
         contenido: `Hoy la sorpresa es un poquito más personal: quería dejarte algo que no fuese solo texto en una pantalla.
@@ -37,6 +39,8 @@ Aquí irá un audio mío para que puedas escucharlo cuando te apetezca. Sin guio
         archivo: "", // Añade aquí: "assets/audio/audio-dia-03.mp3"
         textoArchivo: "Este huequito está reservado para un audio. Cuando lo añadas, aparecerá aquí el reproductor."
     },
+
+
     {
         dia: 4, tipo: "pokemon", titulo: "Tu equipo Pokémon",
         contenido: `Si tuviera que preparar un equipo pensando en tus gustos, Eevee tendría que estar sí o sí. Y Espeon tendría un puesto reservado, que ya sé que tiene trato de favorito.
@@ -45,38 +49,46 @@ Umbreon y Sylveon tampoco se quedarían fuera. Cada uno tiene su estilo, así qu
 
 Pero hay una pregunta importante: si pudieras llevarte solo uno de ellos de aventura, ¿con quién te quedarías? Yo ya tengo una sospecha… 👀`
     },
+
+
     {
-        dia: 5, tipo: "carta", titulo: "Cinco cositas que me gustan",
-        contenido: `Hoy quería dejarte cinco cosas que me gustan de estos días hablando contigo:
+        dia: 5, tipo: "lista", titulo: "Cinco cositas que me gustan",
+        contenido: `Hoy quería decirte cinco cosas que me gustan del tiempo que llevamos hablando:
 
 1. Que siempre acabamos encontrando algo de lo que hablar.
-2. Que me descubras poco a poco tus gustos y tus pequeñas obsesiones.
-3. Que podamos pasar de una conversación normal a una tontería en cuestión de segundos.
+2. Que me enseñes poco a poco tus gustos y tus pequeñas obsesiones.
+3. Que podamos podemos empezar hablando de una tontería y acabamos teniendo una conversación profunda de cualquier tema.
 4. La curiosidad que me da seguir conociéndote.
-5. Que, sin hacer demasiado ruido, te hayas convertido en parte de mis días.
+5. Que al final sin querer te hayas convertido en parte de mis días.
 
-Y seguro que se me ocurrirán más. Esto no es una lista cerrada, ni mucho menos. ❤️`
+Y seguro que se me ocurrirán más ❤️`
     },
+
+
     {
         dia: 6, tipo: "musica", titulo: "Una canción para escuchar",
         contenido: `Me he puesto a escuchar al Cruzzi porque sé que te encanta y he encontrado una to antigua que me recuerda a nosotros.
 
-«Cuenta Conmigo». Te confieso que no me gusta mucho Cruz Cafuné pero esta canción me ha gustado porque dice cosas que me recuerda a nosotros y simplemente me apetecía compartirla contigo.
+«Cuenta Conmigo». Te confieso que no me gusta mucho Cruz Cafuné pero esta canción me ha gustado porque dice cosas que me recuerda a nosotros y simplemente me apetecía dedicartela.
 
-Dime qué te transmite a ti. 🎧`,
+Dime qué te transmite a ti 🎧`,
         url: "https://youtu.be/YdPTVXUo_-c",
         textoEnlace: "Escuchar «Cuenta Conmigo» en YouTube"
     },
+
+
     {
         dia: 7, tipo: "fuego", titulo: "🔥 Fuego cruzado 🧊",
-        contenido: `Axel y Shawn. Fuego y hielo. Dos estilos completamente distintos que, cuando se juntan, hacen una de las técnicas más míticas.
+        contenido: `Qué locura que nuestros personajes favoritos sean Axel y Shawn, que tienen la técnica más guapa de todas.
 
-Y mira tú por dónde, nosotros tenemos hasta mascota de racha con ese nombre. No sé si es una señal del universo o simplemente otra de nuestras tonterías, pero me hace gracia que tengamos nuestro pequeño nombre para eso.
+Y que nuestro hijo en TikTok se llame así me flipa xd. Será una tontería, pero me hace gracia y me gusta mucho que tengamos nuestro pequeño nombre para eso.
 
-Así que hoy queda oficialmente dedicado a nuestro «🔥 Fuego cruzado 🧊».
+Así que hoy le dedico el día a nuestro «🔥 Fuego cruzado 🧊».
 
-Que la racha siga viva, entrenadora.`
+Mantén la racha porfa.`
     },
+
+
     {
         dia: 8, tipo: "reto", titulo: "La misión de hoy",
         contenido: `Misión de Stardew Valley: tienes una tarde libre y una mochila vacía.
@@ -90,32 +102,42 @@ Tu objetivo es elegir una sola actividad y defender tu decisión como si te fuer
 
 No vale responder «un poquito de todo». Hay que mojarse. La granjera tiene que tomar decisiones.`
     },
-    {
-        dia: 9, tipo: "foto", titulo: "Una ventanita a mi mundo",
-        contenido: `Hoy te enseño un trocito de mi día a día. A veces hablamos desde lugares bastante distintos, así que me apetecía acercarte un poquito el mío.
 
-Aquí puedes encontrar una foto de algún rincón de Almería o de algo que me haya encontrado por aquí y me haya apetecido compartir contigo.`,
-        archivo: "", // Añade aquí: "assets/img/foto-dia-09.jpg"
-        textoArchivo: "Aquí irá una foto de Almería o de algún rincón de mi día a día."
-    },
+
     {
-        dia: 10, tipo: "interactivo", titulo: "Elige nuestro plan imaginario",
-        contenido: `Por un momento podemos saltarnos los kilómetros y elegir un plan. Si hoy pudiéramos compartir una tarde, ¿qué te apetecería más?`,
+        dia: 9, tipo: "foto", titulo: "Una ventanita a mi Almería",
+        contenido: `Hoy te enseño un trocito de mi tierra. Ya te he hablado de este sitio, y me apetecía enseñártelo.
+
+Me he venido a la playa del Cabo de Gata para enseñarte el atardecer, ojalá poder traerte algún día.`,
+        archivo: "", // Añade aquí: "assets/img/foto-dia-09.jpg"
+        textoArchivo: "Aquí irá una foto del atardecer en la playa."
+    },
+
+
+    {
+        dia: 10, tipo: "interactivo", titulo: "Si tuvieras que elegir",
+        contenido: `Imagina que por momento podemos saltarnos los kilómetros y estar una tarde juntos, ¿qué te apetecería más hoy?`,
         opciones: [
-            { texto: "🎮 Una tarde de videojuegos", respuesta: "Plan aprobado. Eso sí, luego no vale enfadarse si pierdes… o si pierdo yo." },
-            { texto: "🍿 Película, manta y algo rico", respuesta: "Plan tranquilo de categoría. Solo falta ponerse de acuerdo con la película, que esa puede ser la verdadera batalla." },
-            { texto: "🚶‍♀️ Salir a descubrir algún sitio", respuesta: "Me gusta. Paseo sin demasiados planes y a ver dónde acabamos." },
-            { texto: "🍰 Merienda y charla sin mirar el reloj", respuesta: "Este plan tiene peligro: empezamos hablando de una cosa y acabamos arreglando el mundo." }
+            { texto: "🎮 Tarde de juegos", respuesta: "Me apetece un montón jugar a algo juntos la verdad, no sé a qué, pero a cualquier cosa." },
+            { texto: "🍿 Peli, manta y algo rico", respuesta: "Netflix chill. Falta ponerse de acuerdo con la película, yo propongo Interstellar." },
+            { texto: "🚶‍♀️ Salir a descubrir algún sitio", respuesta: "Te enseño algún sitio chulo de mi tierra, o me lo enseñas tú de la tuya, me gusta." },
+            { texto: "🍰 Merienda y charla en algún sitio chulo", respuesta: "Este plan tiene peligro: empezamos hablando de una cosa y acabamos arreglando el mundo." }
         ]
     },
+
+
     {
         dia: 11, tipo: "inazuma", titulo: "Un guiño a Bellatrix",
-        contenido: `Hoy le toca su pequeño homenaje a Bellatrix.
+        contenido: `Ya sé que tu personaje favorito es Axel, pero:
 
-Tiene ese punto de personaje que se te queda en la cabeza, y me gusta que tengamos estos gustos tan concretos que de repente aparecen en mitad de cualquier conversación.
+Me acuerdo que dijiste que de pequeña querías ser ella, así que, aunque muy cutre, quería hacerlo "realidad" xd.
 
-Además, entre Axel, Shawn y Bellatrix, Inazuma Eleven ya tiene más de una aparición estelar en este calendario. No podía faltar. ⚽`
+Entonces toma esta foto de tí caracterizada de ella, por lo menos que te haga gracia ajjajaa.`,
+        archivo: "assets/img/antia-bellatrix.png", // Añadir aquí: "assets/img/antia-bellatrix.png"
+        textoArchivo: "Aquí irá una foto de Antía caracterizada como Bellatrix."
     },
+
+
     {
         dia: 12, tipo: "preguntas", titulo: "Pequeño test sobre ti",
         contenido: `Hoy no hay nota ni carta: hoy toca conocerte un poquito más.
@@ -128,16 +150,20 @@ Te dejo tres preguntas para cuando te apetezca contestarlas:
 
 No hace falta responderlas todas de golpe. Me gusta ir descubriendo estas cosas poco a poco.`
     },
+
+
     {
-        dia: 13, tipo: "pokemon", titulo: "El dilema de Eevee",
-        contenido: `Eevee tiene demasiadas evoluciones buenas como para elegir fácilmente. Así que hoy te toca decidir: si pudieras evolucionarlo ahora mismo, ¿qué elegirías?`,
+        dia: 13, tipo: "pokemon", titulo: "Eeveelutions",
+        contenido: `Imagina que tienes un Eevee en la vida real, si pudieras evolucionarlo ahora mismo, ¿qué elegirías?`,
         opciones: [
-            { texto: "🔮 Espeon", respuesta: "Elegancia, poderes psíquicos y encima tu favorito. Elección muy difícil de superar." },
-            { texto: "🌙 Umbreon", respuesta: "Misterioso, tranquilo y con muchísimo estilo. Muy buena elección." },
-            { texto: "🎀 Sylveon", respuesta: "Un encanto, literalmente. Tiene una personalidad imposible de ignorar." },
-            { texto: "💛 Me quedo con Eevee", respuesta: "También vale. A veces la forma original ya es perfecta." }
+            { texto: "🔮 Espeon", respuesta: "Me parece super elegante y encima es tu favorito jiji." },
+            { texto: "🌙 Umbreon", respuesta: "Interesante, es mi favorito, aunque es mas guarro que Folagor." },
+            { texto: "🎀 Sylveon", respuesta: "Literalmente tú, bueno tú eres más bonita aún." },
+            { texto: "💛 Me quedo con Eevee", respuesta: "También vale, es más bonico que to las cosas." }
         ]
     },
+
+
     {
         dia: 14, tipo: "carta", titulo: "Sin grandes discursos",
         contenido: `No quería que todo esto se convirtiera en una colección de frases enormes o promesas de película.
@@ -146,23 +172,27 @@ Me gusta más la idea de disfrutar de lo que tenemos ahora: las conversaciones, 
 
 Estamos lejos y todavía nos quedan muchas cosas por descubrir, pero no hace falta correr. Un día detrás de otro también está bien. ❤️`
     },
+
+
     {
         dia: 15, tipo: "reto", titulo: "Tu recomendación musical",
         contenido: `Hoy te propongo un intercambio: tú eliges una canción de Cruz Cafuné que creas que debería escuchar sí o sí, y me la recomiendas.
 
 Puede ser tu favorita, una que tengas en bucle o una que creas que me puede gustar. Prometo escucharla con atención y no fingir que conozco toda su discografía. 😌`
     },
+
+
     {
         dia: 16, tipo: "video", titulo: "Un saludo en vídeo",
         contenido: `Hoy quería cambiar un poco el formato y dejarte un vídeo mío. Algo sencillo, sin producción de cine: un saludo, una tontería o simplemente un momento que me apetezca compartir contigo.`,
         archivo: "", // Añade aquí: "assets/videos/video-dia-16.mp4"
         textoArchivo: "Aquí irá un vídeo mío. Puedes verlo cuando te apetezca."
     },
-    {
-        dia: 17, tipo: "lista", titulo: "Una lista de pequeñas aventuras",
-        contenido: `No hace falta hacer planes enormes. A veces las mejores ideas son las más sencillas.
 
-Te dejo algunas cosas que estaría guay hacer algún día, cuando se pueda y si nos apetece:
+
+    {
+        dia: 17, tipo: "lista", titulo: "Una pequeña lista",
+        contenido: `Cuando podamos vernos en persona no hace falta hacer planes enormes. A veces las mejores ideas son las más sencillas:
 
 • Descubrir un sitio nuevo.
 • Compartir una tarde de videojuegos.
@@ -172,6 +202,8 @@ Te dejo algunas cosas que estaría guay hacer algún día, cuando se pueda y si 
 
 La lista queda abierta. Se aceptan propuestas y cambios de última hora.`
     },
+
+
     {
         dia: 18, tipo: "stardew", titulo: "Nuestra pequeña granja",
         contenido: `Si esto fuera Stardew Valley, hoy tocaría diseñar una granjita sin preocuparnos por el dinero, la energía ni la hora de dormir.
@@ -180,6 +212,8 @@ Yo me encargaría de poner algún cofre en un sitio absurdo y tú seguramente ac
 
 Lo importante es que habría animales, cultivos y cero prisas. 🌻`
     },
+
+
     {
         dia: 19, tipo: "carta", titulo: "Una invitación sin presión",
         contenido: `Hay algo que me gustaría hacer algún día: que podamos hablar también cara a cara, aunque sea a través de una pantalla.
@@ -188,14 +222,18 @@ Si en algún momento te apetece, podríamos hacer una videollamada tranquilament
 
 Y si todavía no te apetece, no pasa absolutamente nada. Seguimos a nuestro ritmo, que también está bien. ❤️`
     },
+
+
     {
         dia: 20, tipo: "carta", titulo: "Lo que me está gustando",
         contenido: `Una de las cosas que más me está gustando de estos días es ir descubriendo cómo eres poco a poco.
 
-Tus gustos, las cosas que te hacen ilusión, las conversaciones inesperadas y todas esas pequeñas pinceladas que hacen que alguien deje de ser simplemente una persona con la que hablas y empiece a tener un huequito en tu rutina.
+Tus gustos, las cosas que te hacen ilusión, las que no y todas esas pequeñas pinceladas que hacen que alguien se convierta en una persona especial, y para mí es inevitable pensar que eres especial.
 
-No sé qué traerán los próximos días, pero sí sé que me apetece seguir conociéndote.`
+No sé qué pasará en los próximos días, pero sí sé que me apetece seguir conociéndote.`
     },
+
+
     {
         dia: 21, tipo: "cumple", titulo: "¡¡FELIZ CUMPLEAÑOS, ANTÍA!! 🎂",
         contenido: `¡¡FELIZ CUMPLEAÑOS!! ❤️
@@ -212,6 +250,8 @@ PD: Hoy tienes permiso para saltarte cualquier misión, granjera. Es tu día.`,
         archivo: "", // Opcional: "assets/videos/felicitacion-cumple.mp4"
         textoArchivo: "Si quieres, puedes añadir aquí tu vídeo de felicitación."
     },
+
+
     {
         dia: 22, tipo: "fuego", titulo: "El reto del Fuego Cruzado",
         contenido: `Última misión especial de nuestra dupla: hoy toca mantener viva la leyenda del Fuego Cruzado.
@@ -224,6 +264,8 @@ Elige una de estas tres pruebas:
 
 La única regla es que no vale dejar a la mascota sin combustible. 🔥🧊`
     },
+
+
     {
         dia: 23, tipo: "sorpresa", titulo: "Un pequeño capítulo extra",
         contenido: `Si nuestra historia fuese un videojuego, este sería uno de esos capítulos tranquilos en los que no aparece ningún jefe final.
@@ -232,18 +274,20 @@ Solo dos personajes hablando, compartiendo música, descubriendo gustos y desblo
 
 No sé cuál será la siguiente misión, pero me está gustando esta partida. Y eso que todavía no hemos visto ni la mitad del mapa. ✨`
     },
+
+
     {
         dia: 24, tipo: "carta", titulo: "Feliz Navidad ❤️",
         contenido: `Y llegamos al último día del calendario.
 
-Espero que estas pequeñas sorpresas te hayan sacado alguna sonrisa, que hayas encontrado algún detalle que te haya gustado y que abrir una casilla cada día haya sido un ratito agradable.
+Espero que estas pequeñas sorpresas te hayan sacado alguna sonrisa, que hayas encontrado algún detalle que te haya gustado y que abrir una casilla cada día haya sido un momento agradable.
 
-No quería hacer algo enorme ni perfecto. Quería preparar algo que tuviera un poquito de nosotros: tus gustos, mis tonterías, alguna canción, videojuegos, recuerdos y muchas ganas de seguir descubriendo cosas.
+No quería hacer algo enorme ni perfecto, solo quería preparar algo que tuviera un poquito de nosotros, tus gustos, mis tonterías... Y muchas ganas de seguir descubriendo cosas.
 
-Gracias por formar parte de mis días durante este tiempo. Ojalá pases una Navidad preciosa, llena de momentos bonitos y de gente que te quiera mucho.
+Gracias por formar parte de mis días durante este tiempo. Ojalá pases una Navidad preciosa con tu gente, que seguro que te quiere mucho.
 
-Y aunque se acabe el calendario, no se acaba la conversación. Nos quedan muchas cosas por contarnos.
+Y aunque me da pena que se acabe el calendario, me ha encantado prepararlo para tí y espero que te haya gustado.
 
-Feliz Navidad, Antía. ❤️`
+Feliz Navidad Antía ❤️`
     }
 ];
