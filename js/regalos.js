@@ -32,22 +32,20 @@ Disfruta del primer día y no intentes mirar los siguientes, que no puedes. 👀
 
 
     {
-        dia: 3, tipo: "audio", titulo: "Un ratito de mi voz",
-        contenido: `Hoy la sorpresa es un poquito más personal: quería dejarte algo que no fuese solo texto en una pantalla.
-
-Aquí irá un audio mío para que puedas escucharlo cuando te apetezca. Sin guion de película ni discurso preparado: simplemente yo, hablando contigo un ratito.`,
-        archivo: "", // Añade aquí: "assets/audio/audio-dia-03.mp3"
-        textoArchivo: "Este huequito está reservado para un audio. Cuando lo añadas, aparecerá aquí el reproductor."
+        dia: 3, tipo: "audio", titulo: "Mensajito",
+        contenido: `Hoy solo soy yo diciendo tonterías`,
+        archivo: "assets/audio/audio-dia-03.mp3", // Añadir aquí: "assets/audio/audio-dia-03.mp3"
+        textoArchivo: "Este huequito está reservado para un audio. Cuando lo añada, aparecerá aquí el reproductor."
     },
 
 
     {
         dia: 4, tipo: "pokemon", titulo: "Tu equipo Pokémon",
-        contenido: `Si tuviera que preparar un equipo pensando en tus gustos, Eevee tendría que estar sí o sí. Y Espeon tendría un puesto reservado, que ya sé que tiene trato de favorito.
+        contenido: `Si los Pokémon existieran y pudieras preparar un equipo totalmente a tu gusto.
 
-Umbreon y Sylveon tampoco se quedarían fuera. Cada uno tiene su estilo, así que el equipo tendría bastante personalidad.
+Qué 6 Pokémon formarían tu equipo?
 
-Pero hay una pregunta importante: si pudieras llevarte solo uno de ellos de aventura, ¿con quién te quedarías? Yo ya tengo una sospecha… 👀`
+Y otra pregunta, si solo te pudieras llevar a uno de ellos a todos lados cuál sería?`
     },
 
 
