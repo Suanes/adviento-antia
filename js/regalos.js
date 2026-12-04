@@ -55,8 +55,8 @@ Y otra pregunta, si solo te pudieras llevar a uno de ellos a todos lados cuál s
 
 1. Que siempre acabamos encontrando algo de lo que hablar.
 2. Que me enseñes poco a poco tus gustos y tus pequeñas obsesiones.
-3. Que podamos podemos empezar hablando de una tontería y acabamos teniendo una conversación profunda de cualquier tema.
-4. La curiosidad que me da seguir conociéndote.
+3. Que podemos empezar hablando de una tontería y acabamos teniendo una conversación profunda de cualquier tema.
+4. No pierdo la curiosidad que me da seguir conociéndote.
 5. Que al final sin querer te hayas convertido en parte de mis días.
 
 Y seguro que se me ocurrirán más ❤️`
@@ -65,11 +65,11 @@ Y seguro que se me ocurrirán más ❤️`
 
     {
         dia: 6, tipo: "musica", titulo: "Una canción para escuchar",
-        contenido: `Me he puesto a escuchar al Cruzzi porque sé que te encanta y he encontrado una to antigua que me recuerda a nosotros.
+        contenido: `Me he puesto a escuchar al Cruzzi porque sé que te encanta y he encontrado una to antigua que me ha gustado.
 
-«Cuenta Conmigo». Te confieso que no me gusta mucho Cruz Cafuné pero esta canción me ha gustado porque dice cosas que me recuerda a nosotros y simplemente me apetecía dedicartela.
+«Cuenta Conmigo». Mira que no me gusta mucho Cruz Cafuné pero esta canción me ha gustado porque dice cosas que me recuerdan a nosotros y simplemente me apetecía decírtelo, aunque seguro que es de las típicas suyas.
 
-Dime qué te transmite a ti 🎧`,
+Dime qué piensas tú 🎧`,
         url: "https://youtu.be/YdPTVXUo_-c",
         textoEnlace: "Escuchar «Cuenta Conmigo» en YouTube"
     },
@@ -77,13 +77,13 @@ Dime qué te transmite a ti 🎧`,
 
     {
         dia: 7, tipo: "fuego", titulo: "🔥 Fuego cruzado 🧊",
-        contenido: `Qué locura que nuestros personajes favoritos sean Axel y Shawn, que tienen la técnica más guapa de todas.
+        contenido: `Qué locura que nuestros personajes favoritos sean Axel y Shawn, que juntos tienen la técnica más guapa de todas.
 
-Y que nuestro hijo en TikTok se llame así me flipa xd. Será una tontería, pero me hace gracia y me gusta mucho que tengamos nuestro pequeño nombre para eso.
+Y que nuestro hijo en TikTok se llame así me flipa xd. Será una tontería, pero me hace gracia y me gusta mucho que tengamos eso juntos.
 
 Así que hoy le dedico el día a nuestro «🔥 Fuego cruzado 🧊».
 
-Mantén la racha porfa.`
+PD: Mantén la racha porfa.`
     },
 
 
