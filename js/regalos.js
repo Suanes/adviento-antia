@@ -54,9 +54,13 @@ Y otra pregunta, si solo te pudieras llevar a uno de ellos a todos lados cuál s
         contenido: `Hoy quería decirte cinco cosas que me gustan del tiempo que llevamos hablando:
 
 1. Que siempre acabamos encontrando algo de lo que hablar.
+
 2. Que me enseñes poco a poco tus gustos y tus pequeñas obsesiones.
+
 3. Que podemos empezar hablando de una tontería y acabamos teniendo una conversación profunda de cualquier tema.
+
 4. No pierdo la curiosidad que me da seguir conociéndote.
+
 5. Que al final sin querer te hayas convertido en parte de mis días.
 
 Y seguro que se me ocurrirán más ❤️`
