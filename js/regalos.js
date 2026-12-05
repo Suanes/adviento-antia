@@ -71,11 +71,11 @@ Y seguro que se me ocurrirán más ❤️`
         dia: 6, tipo: "musica", titulo: "Una canción para escuchar",
         contenido: `Me he puesto a escuchar al Cruzzi porque sé que te encanta y he encontrado una to antigua que me ha gustado.
 
-«Cuenta Conmigo». Mira que no me gusta mucho Cruz Cafuné pero esta canción me ha gustado porque dice cosas que me recuerdan a nosotros y simplemente me apetecía decírtelo, aunque seguro que es de las típicas suyas.
+Mira que no me gusta mucho Cruz Cafuné pero esta canción me ha gustado porque dice cosas que me recuerdan a nosotros y simplemente me apetecía decírtelo, aunque supongo que es de las típicas suyas.
 
 Dime qué piensas tú 🎧`,
         url: "https://youtu.be/YdPTVXUo_-c",
-        textoEnlace: "Escuchar «Cuenta Conmigo» en YouTube"
+        textoEnlace: "Escuchar la canción en YouTube"
     },
 
 
