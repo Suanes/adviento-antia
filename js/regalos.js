@@ -92,17 +92,18 @@ PD: Mantén la racha porfa.`
 
 
     {
-        dia: 8, tipo: "reto", titulo: "La misión de hoy",
-        contenido: `Misión de Stardew Valley: tienes una tarde libre y una mochila vacía.
+        dia: 8, tipo: "reto", titulo: "¡Necesito una estilista para Lucía!",
+        contenido: `¡Tengo una misión para ti! Y esta vez necesito tu buen gusto. 👀
 
-Tu objetivo es elegir una sola actividad y defender tu decisión como si te fuera la vida en ello:
+Ahora que por fin puego jugar al geteaseis me he dado cuenta de que tengo un pequeño problema: no tengo ni idea de vestir a Jason, así que imagínate a Lucía. Por eso te necesito a tí.
 
-🌊 Playa y relax.
-⛏️ Minas y aventura.
-🎣 Pesca tranquila.
-🌾 Día completo en la granja.
+Hay una web con la que puedes crear outfits para Lucía, además te prepara un ticket con las piezas y las tiendas donde conseguirlas.
 
-No vale responder «un poquito de todo». Hay que mojarse. La granjera tiene que tomar decisiones.`
+Tu reto es crear al menos UN outfit para Lucía, generar su ticket y pasármelo poder ir de tienda en tienda comprando cada prenda.
+
+Y si otro día me pasas más tickets te lo agradecería, cuantos más mejor jiji ❤️`,
+        url: "https://luciaswardrobe.netlify.app/",
+        textoEnlace: "👗 ¡Crear outfit para Lucía!"
     },
 
 
