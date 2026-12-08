@@ -109,11 +109,23 @@ Y si otro día me pasas más tickets te lo agradecería, cuantos más mejor jiji
 
     {
         dia: 9, tipo: "foto", titulo: "Una ventanita a mi Almería",
-        contenido: `Hoy te enseño un trocito de mi tierra. Ya te he hablado de este sitio, y me apetecía enseñártelo.
+        contenido: `Hoy te enseño un trocito de mi tierra. Ya te he hablado de este sitio y me apetecía enseñártelo un poquito mejor.
 
-Me he venido a la playa del Cabo de Gata para enseñarte el atardecer, ojalá poder traerte algún día.`,
-        archivo: "", // Añade aquí: "assets/img/foto-dia-09.jpg"
-        textoArchivo: "Aquí irá una foto del atardecer en la playa."
+Ayer me fui al Zapillo a echar unas fotos al atardecer y te he preparado una pequeña galería con las que más me gustan.
+
+Oojalá algún día pueda enseñarte este sitio en persona. ❤️`,
+        galeria: [
+            { archivo: "assets/img/dia-09-zapillo/2026-12-07_Dia-09_Adviento-01.jpg", nombreDescarga: "2026-12-07_Dia-09_Adviento-01.jpg" },
+            { archivo: "assets/img/dia-09-zapillo/2026-12-07_Dia-09_Adviento-02.jpg", nombreDescarga: "2026-12-07_Dia-09_Adviento-02.jpg" },
+            { archivo: "assets/img/dia-09-zapillo/2026-12-07_Dia-09_Adviento-03.jpg", nombreDescarga: "2026-12-07_Dia-09_Adviento-03.jpg" },
+            { archivo: "assets/img/dia-09-zapillo/2026-12-07_Dia-09_Adviento-04.jpg", nombreDescarga: "2026-12-07_Dia-09_Adviento-04.jpg" },
+            { archivo: "assets/img/dia-09-zapillo/2026-12-07_Dia-09_Adviento-05.jpg", nombreDescarga: "2026-12-07_Dia-09_Adviento-05.jpg" },
+            { archivo: "assets/img/dia-09-zapillo/2026-12-07_Dia-09_Adviento-06.jpg", nombreDescarga: "2026-12-07_Dia-09_Adviento-06.jpg" },
+            { archivo: "assets/img/dia-09-zapillo/2026-12-07_Dia-09_Adviento-07.jpg", nombreDescarga: "2026-12-07_Dia-09_Adviento-07.jpg" },
+            { archivo: "assets/img/dia-09-zapillo/2026-12-07_Dia-09_Adviento-08.jpg", nombreDescarga: "2026-12-07_Dia-09_Adviento-08.jpg" },
+            { archivo: "assets/img/dia-09-zapillo/2026-12-07_Dia-09_Adviento-09.jpg", nombreDescarga: "2026-12-07_Dia-09_Adviento-09.jpg" },
+            { archivo: "assets/img/dia-09-zapillo/2026-12-07_Dia-09_Adviento-10.jpg", nombreDescarga: "2026-12-07_Dia-09_Adviento-10.jpg" }
+        ]
     },
 
 

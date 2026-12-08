@@ -9,7 +9,7 @@
 ## Añadir tus medios (opcional)
 Los huecos de audio, foto y vídeo ya están preparados. Copia tus archivos a la carpeta indicada y rellena el campo `archivo` del día correspondiente en `js/regalos.js`:
 - Día 3: `assets/audio/audio-dia-03.mp3`
-- Día 9: `assets/img/foto-dia-09.jpg`
+- Día 9: utiliza la propiedad `galeria` (ver el apartado de galerías más abajo).
 - Día 16: `assets/videos/video-dia-16.mp4`
 - Día 21: `assets/videos/felicitacion-cumple.mp4` (opcional)
 
@@ -44,3 +44,17 @@ Formatos de imagen reconocidos: JPG, JPEG, PNG, GIF, WEBP, AVIF, SVG y BMP.
 El botón de guardado aparece únicamente cuando el medio es una imagen. Los audios y vídeos mantienen sus reproductores habituales.
 
 **En iPhone:** el botón puede descargar la imagen a Archivos/Descargas, según el navegador y la versión de iOS. Desde ahí se puede compartir y guardar en Fotos. También puede mantener pulsada la imagen para usar la opción de guardar que ofrezca Safari.
+
+
+## Añadir una galería de varias imágenes a cualquier día
+
+En cualquier regalo puedes añadir una propiedad `galeria` con una lista de fotos. Cada foto puede ser una ruta simple o un objeto con opciones:
+
+    galeria: [
+        "assets/img/foto-01.jpg",
+        { archivo: "assets/img/foto-02.jpg", nombreDescarga: "Mi-foto.jpg", pie: "Atardecer" }
+    ]
+
+La web crea automáticamente una galería adaptable al móvil y un botón para guardar cada foto. Al tocar la imagen se abre también el archivo original en otra pestaña. No se convierten ni se comprimen los JPG.
+
+Las fotos del día 9 están en `assets/img/dia-09-zapillo/` y se llaman `2026-12-07_Dia-09_Adviento-01.jpg` hasta `2026-12-07_Dia-09_Adviento-10.jpg`. Se conserva el orden numérico que tenían en la carpeta original.

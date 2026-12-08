@@ -209,6 +209,53 @@ footer { margin: 30px 0 4px; color: #ad8291; font-size: 13px; }
     font: italic 12px/1.5 Arial, sans-serif;
     text-align: center;
 }
+
+/* Galería de fotos: usa siempre los archivos originales, sin compresión adicional. */
+.galeria-regalo {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 18px;
+    text-align: center;
+}
+.foto-galeria {
+    min-width: 0;
+    margin: 0;
+    padding: 9px;
+    border: 1px solid #efd6de;
+    border-radius: 15px;
+    background: #fffaf8;
+    box-shadow: 0 5px 16px rgba(113,62,80,.07);
+}
+.abrir-foto-original { display: block; border-radius: 10px; overflow: hidden; }
+.imagen-galeria {
+    display: block;
+    width: 100%;
+    height: 245px;
+    border-radius: 10px;
+    object-fit: contain;
+    background: #f6e9ec;
+}
+.pie-foto-galeria {
+    margin: 8px 0 2px;
+    color: #98717e;
+    font: 11px/1.4 Arial, sans-serif;
+}
+.guardar-foto-galeria {
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    min-height: 39px;
+    margin: 8px 0 0;
+    padding: 8px 7px;
+    font-size: 11px;
+}
+.contenido-ventana:has(.galeria-regalo) { width: min(100%, 700px); }
+@media (max-width: 560px) {
+    .galeria-regalo { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+    .imagen-galeria { height: min(68vh, 430px); }
+    .contenido-ventana:has(.galeria-regalo) { width: 100%; }
+}
 .aviso-media { margin-top: 12px; color: #a98994; font: 11px/1.5 Arial, sans-serif; text-align: center; }
 .aviso {
     position: fixed;

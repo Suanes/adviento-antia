@@ -224,6 +224,57 @@ function agregarMedio(regalo) {
         extra.appendChild(pie);
     }
 }
+function agregarGaleria(galeria, regalo) {
+    if (!Array.isArray(galeria) || !galeria.length) return;
+
+    const contenedor = document.createElement("div");
+    contenedor.className = "galeria-regalo";
+    contenedor.setAttribute("aria-label", `Galería de imágenes del día ${regalo.dia}`);
+
+    galeria.forEach((foto, indice) => {
+        const datos = typeof foto === "string" ? { archivo: foto } : foto;
+        if (!datos || !datos.archivo) return;
+
+        const tarjeta = document.createElement("figure");
+        tarjeta.className = "foto-galeria";
+
+        // La imagen se sirve directamente desde el JPG original, sin recomprimirlo.
+        const enlaceFoto = document.createElement("a");
+        enlaceFoto.className = "abrir-foto-original";
+        enlaceFoto.href = datos.archivo;
+        enlaceFoto.target = "_blank";
+        enlaceFoto.rel = "noopener noreferrer";
+        enlaceFoto.setAttribute("aria-label", `Abrir foto ${indice + 1} a tamaño original`);
+
+        const imagen = document.createElement("img");
+        imagen.className = "imagen-galeria";
+        imagen.src = datos.archivo;
+        imagen.alt = datos.alt || `Fotografía ${indice + 1} del atardecer en El Zapillo`;
+        imagen.loading = "lazy";
+        imagen.decoding = "async";
+        imagen.addEventListener("error", () => {
+            tarjeta.remove();
+            mostrarAviso(`No se ha podido cargar la foto ${indice + 1}. Revisa su ruta.`);
+        }, { once: true });
+        enlaceFoto.appendChild(imagen);
+
+        const pie = document.createElement("figcaption");
+        pie.className = "pie-foto-galeria";
+        pie.textContent = datos.pie || `Foto ${String(indice + 1).padStart(2, "0")}`;
+
+        const botonGuardar = document.createElement("a");
+        botonGuardar.className = "boton-regalo guardar-imagen guardar-foto-galeria";
+        botonGuardar.href = datos.archivo;
+        botonGuardar.download = datos.nombreDescarga || datos.archivo.split("/").pop();
+        botonGuardar.textContent = "❤️ Guardar foto original";
+        botonGuardar.setAttribute("aria-label", `Guardar foto ${indice + 1} en calidad original`);
+
+        tarjeta.append(enlaceFoto, pie, botonGuardar);
+        contenedor.appendChild(tarjeta);
+    });
+
+    if (contenedor.childElementCount) extra.appendChild(contenedor);
+}
 function agregarOpciones(opciones) {
     if (!Array.isArray(opciones) || !opciones.length) return;
     const grupo = document.createElement("div");
@@ -260,6 +311,7 @@ function abrirRegalo(regalo, casilla) {
         : "tarjeta-regalo";
     agregarParrafos(regalo.contenido, clase);
     agregarMedio(regalo);
+    agregarGaleria(regalo.galeria, regalo);
     agregarEnlace(regalo.url, regalo.textoEnlace);
     agregarOpciones(regalo.opciones);
 
