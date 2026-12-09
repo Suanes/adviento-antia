@@ -58,3 +58,15 @@ En cualquier regalo puedes añadir una propiedad `galeria` con una lista de foto
 La web crea automáticamente una galería adaptable al móvil y un botón para guardar cada foto. Al tocar la imagen se abre también el archivo original en otra pestaña. No se convierten ni se comprimen los JPG.
 
 Las fotos del día 9 están en `assets/img/dia-09-zapillo/` y se llaman `2026-12-07_Dia-09_Adviento-01.jpg` hasta `2026-12-07_Dia-09_Adviento-10.jpg`. Se conserva el orden numérico que tenían en la carpeta original.
+
+
+## Actualizar la web en GitHub
+
+1. Descomprime esta versión actualizada.
+2. En la carpeta de tu repositorio local, sustituye los archivos del proyecto por los actualizados (`index.html`, `css/`, `js/` y `README.txt`). Conserva y vuelve a copiar tus carpetas `assets/` originales: este ZIP de trabajo no incluye tus fotos ni audios.
+3. Abre GitHub Desktop (si es el método que utilizas), revisa los cambios y escribe un resumen como `Actualiza el día 8 del calendario`.
+4. Pulsa **Commit to main** y después **Push origin**. Si trabajas desde la web de GitHub, sube los archivos modificados respetando las mismas rutas y confirma los cambios.
+5. En GitHub, entra en **Actions** para comprobar que la publicación termina correctamente (si tu Pages está configurado mediante Actions). Si Pages publica directamente desde una rama, el cambio aparecerá al terminar el despliegue.
+6. Abre la web y fuerza una recarga (Ctrl + F5) para comprobar el día 8 y los tres botones.
+
+Importante: no subas una carpeta `assets/` vacía encima de la que ya tienes; conserva tus archivos multimedia originales.

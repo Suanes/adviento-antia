@@ -145,15 +145,27 @@ function agregarParrafos(texto, clase = "") {
     });
     contenido.appendChild(bloque);
 }
-function agregarEnlace(url, texto) {
+function agregarEnlace(url, texto, tachado = false) {
     if (!url) return;
     const enlace = document.createElement("a");
     enlace.className = "enlace-regalo";
     enlace.href = url;
     enlace.target = "_blank";
     enlace.rel = "noopener noreferrer";
-    enlace.textContent = texto || "Abrir enlace";
+
+    if (tachado) {
+        const textoTachado = document.createElement("span");
+        textoTachado.className = "texto-tachado";
+        textoTachado.textContent = texto || "Abrir enlace";
+        enlace.appendChild(textoTachado);
+    } else {
+        enlace.textContent = texto || "Abrir enlace";
+    }
     extra.appendChild(enlace);
+}
+function agregarEnlaces(enlaces) {
+    if (!Array.isArray(enlaces)) return;
+    enlaces.forEach(enlace => agregarEnlace(enlace.url, enlace.texto, enlace.tachado));
 }
 function agregarMedio(regalo) {
     if (!regalo.archivo) {
@@ -266,7 +278,7 @@ function agregarGaleria(galeria, regalo) {
         botonGuardar.className = "boton-regalo guardar-imagen guardar-foto-galeria";
         botonGuardar.href = datos.archivo;
         botonGuardar.download = datos.nombreDescarga || datos.archivo.split("/").pop();
-        botonGuardar.textContent = "❤️ Guardar foto original";
+        botonGuardar.textContent = "❤️ Guardar foto";
         botonGuardar.setAttribute("aria-label", `Guardar foto ${indice + 1} en calidad original`);
 
         tarjeta.append(enlaceFoto, pie, botonGuardar);
@@ -313,6 +325,7 @@ function abrirRegalo(regalo, casilla) {
     agregarMedio(regalo);
     agregarGaleria(regalo.galeria, regalo);
     agregarEnlace(regalo.url, regalo.textoEnlace);
+    agregarEnlaces(regalo.enlaces);
     agregarOpciones(regalo.opciones);
 
     ventana.classList.remove("ventana-oculta");

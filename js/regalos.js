@@ -95,15 +95,18 @@ PD: Mantén la racha porfa.`
         dia: 8, tipo: "reto", titulo: "¡Necesito una estilista para Lucía!",
         contenido: `¡Tengo una misión para ti! Y esta vez necesito tu buen gusto. 👀
 
-Ahora que por fin puego jugar al geteaseis me he dado cuenta de que tengo un pequeño problema: no tengo ni idea de vestir a Jason, así que imagínate a Lucía. Por eso te necesito a tí.
+Ahora que por fin puedo jugar al GTA VI me he dado cuenta de que tengo un pequeño problema: no tengo ni idea de vestir a Jason, así que imagínate a Lucía. Por eso te necesito a ti.
 
-Hay una web con la que puedes crear outfits para Lucía, además te prepara un ticket con las piezas y las tiendas donde conseguirlas.
+Te he dejado dos herramientas para que puedas crear outfits para Lucía a tu gusto. Cuando tengas uno que te encante, pulsa el botón «Share» de la página y envíame el enlace que te genere. Así podré ver las prendas e intentar recrear el conjunto en el juego.
 
-Tu reto es crear al menos UN outfit para Lucía, generar su ticket y pasármelo poder ir de tienda en tienda comprando cada prenda.
+Si el enlace no funciona o no te deja compartirlo, mándame una captura de pantalla del outfit y nos apañamos igualmente.
 
-Y si otro día me pasas más tickets te lo agradecería, cuantos más mejor jiji ❤️`,
-        url: "https://luciaswardrobe.netlify.app/",
-        textoEnlace: "👗 ¡Crear outfit para Lucía!"
+Tu reto es crear al menos UN outfit para Lucía. Y si otro día te apetece pasarme más, yo encantado: ¡cuantos más, mejor! jiji ❤️`,
+        enlaces: [
+            { url: "https://luciaswardrobe.netlify.app/", texto: "Lucia's Wardrobe", tachado: true },
+            { url: "https://viceandseek.com/outfits#closet", texto: "👗 Vice and Seek" },
+            { url: "https://six.mics.dev/customize?who=lucia", texto: "VI Customizer" }
+        ]
     },
 
 
@@ -131,12 +134,11 @@ Oojalá algún día pueda enseñarte este sitio en persona. ❤️`,
 
     {
         dia: 10, tipo: "interactivo", titulo: "Si tuvieras que elegir",
-        contenido: `Imagina que por momento podemos saltarnos los kilómetros y estar una tarde juntos, ¿qué te apetecería más hoy?`,
+        contenido: `Imagina que por momento podemos skipear los kilómetros y estar una tarde juntos, ¿qué te apetecería más hoy?`,
         opciones: [
             { texto: "🎮 Tarde de juegos", respuesta: "Me apetece un montón jugar a algo juntos la verdad, no sé a qué, pero a cualquier cosa." },
-            { texto: "🍿 Peli, manta y algo rico", respuesta: "Netflix chill. Falta ponerse de acuerdo con la película, yo propongo Interstellar." },
-            { texto: "🚶‍♀️ Salir a descubrir algún sitio", respuesta: "Te enseño algún sitio chulo de mi tierra, o me lo enseñas tú de la tuya, me gusta." },
-            { texto: "🍰 Merienda y charla en algún sitio chulo", respuesta: "Este plan tiene peligro: empezamos hablando de una cosa y acabamos arreglando el mundo." }
+            { texto: "🍿 Peli, manta y algo rico", respuesta: "Netflix and cuddle, falta ponerse de acuerdo con la película, yo propongo Interstellar." },
+            { texto: "🚶‍♀️ Salir a descubrir algún sitio", respuesta: "Te enseño algún sitio chulo de mi tierra, o me lo enseñas tú de la tuya, me vale cualquiera." }
         ]
     },
 
