@@ -144,7 +144,7 @@ Oojalá algún día pueda enseñarte este sitio en persona. ❤️`,
 
 
     {
-        dia: 11, tipo: "inazuma", titulo: "Un guiño a Bellatrix",
+        dia: 11, tipo: "inazuma", titulo: "Antrix",
         contenido: `Ya sé que tu personaje favorito es Axel, pero:
 
 Me acuerdo que dijiste que de pequeña querías ser ella, así que, aunque muy cutre, quería hacerlo "realidad" xd.
@@ -157,15 +157,13 @@ Entonces toma esta foto de tí caracterizada de ella, por lo menos que te haga g
 
     {
         dia: 12, tipo: "preguntas", titulo: "Pequeño test sobre ti",
-        contenido: `Hoy no hay nota ni carta: hoy toca conocerte un poquito más.
-
-Te dejo tres preguntas para cuando te apetezca contestarlas:
+        contenido: `Tres preguntas para cuando te apetezca contestarlas:
 
 1. ¿Qué canción podrías escuchar veinte veces sin cansarte?
-2. ¿Qué lugar te gustaría visitar aunque fuese solo un fin de semana?
-3. ¿Qué pequeña cosa te alegra un día malo?
 
-No hace falta responderlas todas de golpe. Me gusta ir descubriendo estas cosas poco a poco.`
+2. ¿Qué lugar te gustaría visitar un finde?
+
+3. ¿Qué pequeña cosa te alegra un mal día?`
     },
 
 
@@ -181,6 +179,7 @@ No hace falta responderlas todas de golpe. Me gusta ir descubriendo estas cosas 
     },
 
 
+/*
     {
         dia: 14, tipo: "carta", titulo: "Sin grandes discursos",
         contenido: `No quería que todo esto se convirtiera en una colección de frases enormes o promesas de película.
@@ -188,6 +187,27 @@ No hace falta responderlas todas de golpe. Me gusta ir descubriendo estas cosas 
 Me gusta más la idea de disfrutar de lo que tenemos ahora: las conversaciones, las bromas, las cosas que nos vamos contando y esa curiosidad por saber un poquito más del otro.
 
 Estamos lejos y todavía nos quedan muchas cosas por descubrir, pero no hace falta correr. Un día detrás de otro también está bien. ❤️`
+    },
+*/
+
+
+    {
+    dia: 14, tipo: "carta", titulo: "Un día más cerca de conseguirlo",
+    contenido: `Bueno pequeña, ha llegado el día. ❤️
+
+Llevamos mucho tiempo esperando este lunes y por eso hoy quería decirte una cosita.
+
+Ojalá esta noche puedas descansar bien, que duermas del tirón y no darle más vueltas de las necesarias. Mañana no tienes que demostrarle nada a nadie, ni tampoco tienes que ir pensando en todo lo que podría salir mal. Has llegado hasta aquí y ahora simplemente toca dar todo lo que tengas, con calma y a tu ritmo, hay tiempo.
+
+De verdad espero que salga bien, porque me haría muchísima ilusión que mañana pudieras quitarte ese peso de encima y celebrar que lo has conseguido. Pero quiero que tengas algo muy claro: si no sale a la primera, tampoco pasa absolutamente nada. No va a cambiar nada, no voy a pensar diferente de ti y te aseguro que no vas a tener que afrontar un mal día tú sola si no quieres.
+
+Si sale bien, lo celebraremos. Y si no, aquí estaré igualmente para escucharte, animarte y recordarte que siempre hay otra oportunidad.
+
+No quiero que te pongas presión por nadie, solo quiero que estés tranquila, que descanses y que mañana te trates con un poquito más de cariño del que a veces te das.
+
+Confía un poquito en ti, aunque sea solo por mañana. Yo ya confío por los dos. ❤️
+
+Muchísima suerte mi niña. Estoy contigo.`
     },
 
 
