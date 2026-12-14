@@ -212,10 +212,10 @@ Muchísima suerte mi niña. Estoy contigo.`
 
 
     {
-        dia: 15, tipo: "reto", titulo: "Tu recomendación musical",
-        contenido: `Hoy te propongo un intercambio: tú eliges una canción de Cruz Cafuné que creas que debería escuchar sí o sí, y me la recomiendas.
+        dia: 15, tipo: "reto", titulo: "Recomiéndame",
+        contenido: `Te propongo lo siguiente: tú eliges una canción de Cruz Cafuné que creas que debería escuchar sí o sí, y me la recomiendas.
 
-Puede ser tu favorita, una que tengas en bucle o una que creas que me puede gustar. Prometo escucharla con atención y no fingir que conozco toda su discografía. 😌`
+Puede ser cualquiera, una que creas que me puede gustar. Y yo te prometo que la escucho y busco una que te recomendaría a tí.`
     },
 
 
