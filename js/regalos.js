@@ -218,12 +218,24 @@ Muchísima suerte mi niña. Estoy contigo.`
 Puede ser cualquiera, una que creas que me puede gustar. Y yo te prometo que la escucho y busco una que te recomendaría a tí.`
     },
 
+/*       
+    {
+        dia: 16, tipo: "musica", titulo: "Un saludo en vídeo",
+        contenido: `Hoy quería cambiar un poco el formato y dejarte un vídeo mío. Algo sencillo, sin producción de cine: un saludo, una tontería o simplemente un momento que me apetezca compartir contigo.`,
+        archivo: "assets/video/video-dia-16.mp3", // Añadir aquí: "assets/video/video-dia-16.mp3"
+        textoArchivo: "Este huequito está reservado para un vídeo. Cuando lo añada, aparecerá aquí el reproductor."
+    },
+*/
 
     {
-        dia: 16, tipo: "video", titulo: "Un saludo en vídeo",
-        contenido: `Hoy quería cambiar un poco el formato y dejarte un vídeo mío. Algo sencillo, sin producción de cine: un saludo, una tontería o simplemente un momento que me apetezca compartir contigo.`,
-        archivo: "", // Añade aquí: "assets/videos/video-dia-16.mp4"
-        textoArchivo: "Aquí irá un vídeo mío. Puedes verlo cuando te apetezca."
+        dia: 16, tipo: "musica", titulo: "Re-recomendación",
+        contenido: `Vale he escuchado la que me recomendaste, Movezz en silencio. Y siendo sincero no me ha gustado mucho jajaja 🙃, pero no pasa nada, te lo agradezco igual, es solo que no es mi rollo.
+
+Bien pues quería recomendarte yo una que me parece muy bonita de Triana.`,
+        enlaces: [
+            { url: "https://open.spotify.com/intl-es/track/7sIBeVQuOEphoVrOfbZcj4?si=040c457bdb5f41a9", texto: "🎧 Escuchar en Spotify" },
+            { url: "https://youtu.be/rI3rCM_7xEw", texto: "▶️ Escuchar en YouTube" }
+        ]
     },
 
 
