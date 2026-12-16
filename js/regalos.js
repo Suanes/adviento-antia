@@ -239,6 +239,7 @@ Bien pues quería recomendarte yo una que me parece muy bonita de Triana.`,
     },
 
 
+/*
     {
         dia: 17, tipo: "lista", titulo: "Una pequeña lista",
         contenido: `Cuando podamos vernos en persona no hace falta hacer planes enormes. A veces las mejores ideas son las más sencillas:
@@ -250,6 +251,17 @@ Bien pues quería recomendarte yo una que me parece muy bonita de Triana.`,
 • Tener alguna anécdota que luego recordemos y nos dé la risa.
 
 La lista queda abierta. Se aceptan propuestas y cambios de última hora.`
+    },
+*/
+
+
+    {
+        dia: 17, tipo: "inazuma", titulo: "¡Esto es fútbol al rojo vivo!",
+        contenido: `La tontería del día xd nosotros entrenando en la Ribera del río.`,
+        galeria: [
+            { archivo: "assets/img/2026-12-17_Dia-17_Adviento-01.png", nombreDescarga: "2026-12-17_Dia-17_Adviento-01.png" },
+            { archivo: "assets/img/2026-12-17_Dia-17_Adviento-02.png", nombreDescarga: "2026-12-17_Dia-17_Adviento-02.png" }
+        ]
     },
 
 
