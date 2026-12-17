@@ -22,6 +22,8 @@ Disfruta del primer día y no intentes mirar los siguientes, que no puedes. 👀
 
 ¡Nos vemos mañana! ❤️`
     },
+
+
     {
         dia: 2, tipo: "stardew", titulo: "¡Nuevo Wallpaper desbloqueado!",
         contenido: `Nosotros en Stardew Valley.
@@ -265,6 +267,7 @@ La lista queda abierta. Se aceptan propuestas y cambios de última hora.`
     },
 
 
+/*    
     {
         dia: 18, tipo: "stardew", titulo: "Nuestra pequeña granja",
         contenido: `Si esto fuera Stardew Valley, hoy tocaría diseñar una granjita sin preocuparnos por el dinero, la energía ni la hora de dormir.
@@ -273,8 +276,18 @@ Yo me encargaría de poner algún cofre en un sitio absurdo y tú seguramente ac
 
 Lo importante es que habría animales, cultivos y cero prisas. 🌻`
     },
+*/
 
 
+    {
+        dia: 18, tipo: "carta", titulo: "Solo quería decirte que...",
+        contenido: `Solo quería decirte que te echo de menos y que quiero que te pongas buena de una vez, cuídate mucho y descansa, que me pone triste verte así de mal.
+        
+    Además viene un día importante y te tienes que poner buena para entonces, tú puedes con todo en serio, ánimo.`
+    },
+
+
+/*
     {
         dia: 19, tipo: "carta", titulo: "Una invitación sin presión",
         contenido: `Hay algo que me gustaría hacer algún día: que podamos hablar también cara a cara, aunque sea a través de una pantalla.
@@ -282,6 +295,15 @@ Lo importante es que habría animales, cultivos y cero prisas. 🌻`
 Si en algún momento te apetece, podríamos hacer una videollamada tranquilamente. Sin obligación, sin fecha límite y sin convertirlo en un acontecimiento enorme.
 
 Y si todavía no te apetece, no pasa absolutamente nada. Seguimos a nuestro ritmo, que también está bien. ❤️`
+    },
+*/
+
+    {
+        dia: 19, tipo: "stardew", titulo: "¡Nuevo Wallpaper desbloqueado!",
+        contenido: `Nosotros en Stardew Valley versión verano.
+        Sé que es to cutre pero está bonico 😽`,
+        archivo: "assets/img/wallpaper-stardewvalley-verano.png", // Añade aquí: "assets/img/wallpaper-stardewvalley-verano.png"
+        // textoArchivo: "Wallpaper de nosotros rollo Stardew Valley pero en verano."
     },
 
 
@@ -296,7 +318,7 @@ No sé qué pasará en los próximos días, pero sí sé que me apetece seguir c
 
 
     {
-        dia: 21, tipo: "cumple", titulo: "¡¡FELIZ CUMPLEAÑOS, ANTÍA!! 🎂",
+        dia: 21, tipo: "cumple", titulo: "¡¡FELIZ CUMPLEAÑOS ANTÍAAA!! 🎂",
         contenido: `¡¡FELIZ CUMPLEAÑOS!! ❤️
 
 Hoy el calendario deja de ser de Adviento por un momento, porque el día importante es el tuyo.
