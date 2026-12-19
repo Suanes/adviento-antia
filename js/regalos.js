@@ -306,7 +306,7 @@ Y si todavía no te apetece, no pasa absolutamente nada. Seguimos a nuestro ritm
         // textoArchivo: "Wallpaper de nosotros rollo Stardew Valley pero en verano."
     },
 
-
+/*
     {
         dia: 20, tipo: "carta", titulo: "Lo que me está gustando",
         contenido: `Una de las cosas que más me está gustando de estos días es ir descubriendo cómo eres poco a poco.
@@ -314,6 +314,15 @@ Y si todavía no te apetece, no pasa absolutamente nada. Seguimos a nuestro ritm
 Tus gustos, las cosas que te hacen ilusión, las que no y todas esas pequeñas pinceladas que hacen que alguien se convierta en una persona especial, y para mí es inevitable pensar que eres especial.
 
 No sé qué pasará en los próximos días, pero sí sé que me apetece seguir conociéndote.`
+    },
+*/
+
+
+    {
+        dia: 20, tipo: "inazuma", titulo: "¡Fuego Cruzado!",
+        contenido: `Nosotros haciendo la supertécnica, seríamos un equipazo 🔥🧊 `,
+        archivo: "assets/img/fuego-cruzado_antia-manuel.png", // Añade aquí: "assets/img/fuego-cruzado_antia-manuel.png"
+        // textoArchivo: "Wallpaper de nosotros haciendo el Fuego Cruzado."
     },
 
 
