@@ -301,7 +301,7 @@ Y si todavía no te apetece, no pasa absolutamente nada. Seguimos a nuestro ritm
     {
         dia: 19, tipo: "stardew", titulo: "¡Nuevo Wallpaper desbloqueado!",
         contenido: `Nosotros en Stardew Valley versión verano.
-        Sé que es to cutre pero está bonico 😽`,
+        Sé que es más cutre aún que el anterior xd pero está igual de bonico 😽`,
         archivo: "assets/img/wallpaper-stardewvalley-verano.png", // Añade aquí: "assets/img/wallpaper-stardewvalley-verano.png"
         // textoArchivo: "Wallpaper de nosotros rollo Stardew Valley pero en verano."
     },
