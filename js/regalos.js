@@ -325,7 +325,7 @@ No sé qué pasará en los próximos días, pero sí sé que me apetece seguir c
         // textoArchivo: "Wallpaper de nosotros haciendo el Fuego Cruzado."
     },
 
-
+/*
     {
         dia: 21, tipo: "cumple", titulo: "¡¡FELIZ CUMPLEAÑOS ANTÍAAA!! 🎂",
         contenido: `¡¡FELIZ CUMPLEAÑOS!! ❤️
@@ -341,6 +341,25 @@ Disfruta muchísimo de tu día, cumpleañera. Te mando un abrazo enorme desde Al
 PD: Hoy tienes permiso para saltarte cualquier misión, granjera. Es tu día.`,
         archivo: "", // Opcional: "assets/videos/felicitacion-cumple.mp4"
         textoArchivo: "Si quieres, puedes añadir aquí tu vídeo de felicitación."
+    },
+*/
+
+
+    {
+        dia: 21, tipo: "cumple", titulo: "¡¡FELIZ CUMPLEAÑOS ANTÍAAA!! 🎂",
+        contenido: `¡¡FELICIDADEEESSS!! ❤️
+
+Qué ilusión me hace poder felicitarte hoy en tu día, el día más importante.
+
+No sabes la rabia que me da no poder estar presente. Por eso espero que tengas un día precioso, que te mimen mucho, que te rías un montón y que puedas disfrutarlo rodeada de la gente que quieres. Ojalá este nuevo año te traiga muchísimas cosas buenas, oportunidades bonitas y motivos para seguir adelante y poder estar orgullosa de ti.
+
+Me alegra que nuestros caminos se cruzaran y haber podido conocerte, agradezco un montón que me diera el venazo de hablarte y no me arrepiento. Es una pena la distancia, aunque creo que mil kilómetros se restan cuando dos almas se suman. Hoy solo quería mandarte un poco de cariño desde aquí, y si te puedo sacar una sonrisa, solo con eso sería el más feliz del mundo.
+
+Disfruta muchísimo de tu día y bienvenida a los 19, ya casi me pillas jiji. Te mando un abrazo enorme. ❤️
+
+PD: Aún la sorpresa no está lista y no depende de mí desgraciadamente, así que por lo menos te doy un adelanto, lo siento no puedoo darte mucho más.`,
+        archivo: "assets/img/wide_bottom.png", // Añade: "assets/img/wide_bottom.png"
+        textoArchivo: "Pantalla inferior wide scroll"
     },
 
 
