@@ -351,29 +351,35 @@ PD: Hoy tienes permiso para saltarte cualquier misión, granjera. Es tu día.`,
 
 Qué ilusión me hace poder felicitarte hoy en tu día, el día más importante.
 
-No sabes la rabia que me da no poder estar presente. Por eso espero que tengas un día precioso, que te mimen mucho, que te rías un montón y que puedas disfrutarlo rodeada de la gente que quieres. Ojalá este nuevo año te traiga muchísimas cosas buenas, oportunidades bonitas y motivos para seguir adelante y poder estar orgullosa de ti.
+No sabes la rabia que me da no poder estar presente. Por eso espero que tengas un día precioso, que te mimen mucho, que te rías un montón y que puedas disfrutarlo rodeada de la gente que quieres. Ojalá este nuevo año te traiga muchísimas cosas buenas, oportunidades bonitas y motivos para seguir adelante y poder estar orgullosa de ti misma.
 
-Me alegra que nuestros caminos se cruzaran y haber podido conocerte, agradezco un montón que me diera el venazo de hablarte y no me arrepiento. Es una pena la distancia, aunque creo que mil kilómetros se restan cuando dos almas se suman. Hoy solo quería mandarte un poco de cariño desde aquí, y si te puedo sacar una sonrisa, solo con eso sería el más feliz del mundo.
+Me alegra que nuestros caminos se cruzaran y que haya podido conocerte. Agradezco un montón que me diera el venazo de hablarte y no me arrepiento. Es una pena la distancia, aunque creo que mil kilómetros se restan cuando dos almas se suman. Hoy solo quería mandarte un poco de cariño desde aquí, y si te puedo sacar una sonrisa, solo con eso sería el más feliz del mundo.
 
 Disfruta muchísimo de tu día y bienvenida a los 19, ya casi me pillas jiji. Te mando un abrazo enorme. ❤️
 
-PD: Aún la sorpresa no está lista y no depende de mí desgraciadamente, así que por lo menos te doy un adelanto, lo siento no puedoo darte mucho más.`,
+PD: La sorpresa aún no está lista y no depende de mí desgraciadamente, así que por lo menos te doy un adelanto, lo siento, no puedo darte mucho más.`,
         archivo: "assets/img/wide_bottom.png", // Añade: "assets/img/wide_bottom.png"
         textoArchivo: "Pantalla inferior wide scroll"
     },
 
 
     {
-        dia: 22, tipo: "fuego", titulo: "El reto del Fuego Cruzado",
-        contenido: `Última misión especial de nuestra dupla: hoy toca mantener viva la leyenda del Fuego Cruzado.
+        dia: 22, tipo: "carta", titulo: "Fin de cumple",
+        contenido: `Día 1 de 365 con 19 añicos.
 
-Elige una de estas tres pruebas:
+Na ya en serio, espero que hayas tenido un día muy bonito, que te lo hayas pasado genial con la gente que quieres y sobre todo que te hayas reído mucho y que más adelante puedas recordar el día de ayer con alegría.
 
-1. Mandar un emoji que represente tu día.
-2. Recomendar una canción para la banda sonora de nuestra racha.
-3. Inventar un nombre todavía más absurdo para nuestra mascota.
+Y que este próximo año venga cargado de buenas noticias, y aunque lleguen malas, que llegarán, seas capaz de ser fuerte y mirar hacia adelante, confío en ti, sé que podrás.
 
-La única regla es que no vale dejar a la mascota sin combustible. 🔥🧊`
+Te quiero dar un consejo aprovechando este día. Creeme cuando te digo que jode mucho que la primera cifra de tu edad sea un "1", esto te lo digo porque el tiempo no para y pasa volando, quiero decir que aproveches cada segundo, cada momento, cada oportunidad, que no te dé miedo ni corte hacer nada. Si tienes la oportunidad de hacer algo, hazlo, no te lo pienses ni busques excusas para no hacerlo (obviamente cosas positivas o divertidas, no hagas tonterías), no rechaces planes guays, pasa el máximo tiempo posible con tus mayores aunque parezca un coñazo porque luego los echarás de menos. Te lo dice un viejo que te aprecia y no quiere que cometas sus mismos errores.
+
+Hazme caso, te parecerá una tontería pero ojalá pudiera retroceder en el tiempo y tener tu edad. Pásatelo muy bien este año. Quiero que te lo tomes de la siguiente manera: cada momento en el que no estés riendo es un momento desaprovechado. No estés triste y cuídate mucho.
+
+La vida hay que tomarla con amor y con humor. ❤️
+
+Como último regalo de cumple, como la sorpresa aún no está lista, lo único que puedo hacer es darte el último adelanto, espero que la tengan lo antes posible, sorry.`,
+        archivo: "assets/img/bellota_explosiva.jpg", // Añade: "assets/img/bellota_explosiva.jpg"
+        textoArchivo: "Bellota Explosiva"
     },
 
 
@@ -383,7 +389,10 @@ La única regla es que no vale dejar a la mascota sin combustible. 🔥🧊`
 
 Solo dos personajes hablando, compartiendo música, descubriendo gustos y desbloqueando pequeñas escenas opcionales.
 
-No sé cuál será la siguiente misión, pero me está gustando esta partida. Y eso que todavía no hemos visto ni la mitad del mapa. ✨`
+No sé cuál será la siguiente misión, pero me está gustando esta partida. Y eso que todavía no hemos visto ni la mitad del mapa. ✨`,
+        archivo: "assets/img/wide_bottom.png", // Añade: "assets/img/wide_bottom.png"
+        textoArchivo: "Pantalla inferior wide scroll"
+
     },
 
 
