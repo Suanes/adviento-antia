@@ -167,6 +167,77 @@ function agregarEnlaces(enlaces) {
     if (!Array.isArray(enlaces)) return;
     enlaces.forEach(enlace => agregarEnlace(enlace.url, enlace.texto, enlace.tachado));
 }
+
+function agregarDescarga(ruta, texto, nombreArchivo) {
+    if (!ruta) return;
+
+    const enlace = document.createElement("a");
+    enlace.className = "boton-regalo";
+    enlace.href = ruta;
+    enlace.download = nombreArchivo || ruta.split("/").pop() || "regalo.zip";
+    enlace.textContent = texto || "⬇️ Descargar archivo";
+    enlace.setAttribute("aria-label", texto || "Descargar archivo");
+    extra.appendChild(enlace);
+}
+function agregarAvisoAlternativo(aviso) {
+    if (!aviso) return;
+
+    const desplegable = document.createElement("details");
+    desplegable.className = "aviso-alternativo";
+
+    const titulo = document.createElement("summary");
+    titulo.textContent = aviso.titulo || "⚠️ Aviso";
+
+    desplegable.appendChild(titulo);
+
+    const cuerpo = document.createElement("div");
+    cuerpo.className = "contenido-aviso-alternativo";
+
+    agregarParrafos(aviso.introduccion, "texto-aviso-alternativo");
+    cuerpo.appendChild(contenido.lastElementChild);
+
+    if (aviso.textoQR) {
+        const textoQR = document.createElement("p");
+        textoQR.textContent = aviso.textoQR;
+        cuerpo.appendChild(textoQR);
+    }
+
+    if (aviso.qr) {
+        const imagen = document.createElement("img");
+        imagen.className = "media-regalo";
+        imagen.src = aviso.qr;
+        imagen.alt = "Código QR";
+        imagen.loading = "lazy";
+        cuerpo.appendChild(imagen);
+    }
+
+    if (aviso.textoDescarga) {
+        const instrucciones = document.createElement("div");
+        instrucciones.className = "texto-instrucciones-alternativas";
+
+        String(aviso.textoDescarga).split(/\n\s*\n/).forEach(fragmento => {
+            if (!fragmento.trim()) return;
+
+            const p = document.createElement("p");
+            p.textContent = fragmento.trim();
+            instrucciones.appendChild(p);
+        });
+
+        cuerpo.appendChild(instrucciones);
+    }
+
+    if (aviso.descarga) {
+        const boton = document.createElement("a");
+        boton.className = "boton-regalo";
+        boton.href = aviso.descarga;
+        boton.download = aviso.nombreDescarga || "regalo.zip";
+        boton.textContent = aviso.textoDescargaBoton || "⬇️ Descargar archivo";
+        cuerpo.appendChild(boton);
+    }
+
+    desplegable.appendChild(cuerpo);
+    extra.appendChild(desplegable);
+}
 function agregarMedio(regalo) {
     if (!regalo.archivo) {
         if (regalo.textoArchivo) {
@@ -326,6 +397,8 @@ function abrirRegalo(regalo, casilla) {
     agregarGaleria(regalo.galeria, regalo);
     agregarEnlace(regalo.url, regalo.textoEnlace);
     agregarEnlaces(regalo.enlaces);
+    agregarDescarga(regalo.descarga, regalo.textoDescarga, regalo.nombreDescarga);
+    agregarAvisoAlternativo(regalo.avisoAlternativo);
     agregarOpciones(regalo.opciones);
 
     ventana.classList.remove("ventana-oculta");

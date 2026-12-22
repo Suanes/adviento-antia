@@ -384,21 +384,67 @@ Como último regalo de cumple, como la sorpresa aún no está lista, lo único q
 
 
     {
-        dia: 23, tipo: "sorpresa", titulo: "Un pequeño capítulo extra",
-        contenido: `Si nuestra historia fuese un videojuego, este sería uno de esos capítulos tranquilos en los que no aparece ningún jefe final.
+        dia: 23, tipo: "carta", titulo: "Expresión",
+        contenido: `Simplemente te he hecho una lista en Spotify para que la escuches cuando quieras.
 
-Solo dos personajes hablando, compartiendo música, descubriendo gustos y desbloqueando pequeñas escenas opcionales.
+Aparte, quería dedicarte este poema:
 
-No sé cuál será la siguiente misión, pero me está gustando esta partida. Y eso que todavía no hemos visto ni la mitad del mapa. ✨`,
-        archivo: "assets/img/wide_bottom.png", // Añade: "assets/img/wide_bottom.png"
-        textoArchivo: "Pantalla inferior wide scroll"
+Ahora te tengo más alta.
+Te he hecho sufrir sin querer,
+por quererte. Cada angustia
+que de mi amor te ha nacido
+en vez de hundirte en la pena
+a otro escalón te empinaba
+de tu propia gloria en mí.
 
+Cada dolor por mi culpa
+te volvía más sagrada.
+Ahora no estás a mi lado:
+miro hacia arriba y te veo.
+Pero tú hacia mí te inclinas,
+y hasta mi suelo te tiendes,
+escala de tu cariño,
+desde arriba, tu mirada.
+
+Ahora estás lejos. Mi afán
+de tenerte siempre cerca
+te dio a ti afán de distancia.
+Yo, ciego, siempre creyendo
+que los abrazos enlazan,
+te abrazaba y te abrazaba.
+
+Ahora ya sé que los árboles
+tienen sus pájaros fieles
+porque las ramas no atan:
+ofrecen. Y que las nubes
+nunca desertan los cielos
+porque los cielos las dejan
+que ellas escojan su rumbo
+y que vengan o se vayan
+como quieran, siempre abiertos
+para que se busquen ellas
+su camino. Amor, o cielo,
+no son un camino son
+una oferta de infinitos
+caminos, a nubes, almas.
+
+¿Estarás ahora más cerca?
+¿Tú, libre, suelta, lejana,
+estarás ahora viniendo
+hacia mí, porque me callo,
+porque mi voz silenciosa
+ardiendo toda de espera,
+parece que no te llama?
+
+— Pedro Salinas`,
+        url: "https://open.spotify.com/playlist/7AJZWypkcZ2j0IvVqmKKqD?si=8cf045c600cd48f3&pt=bc9e4e5831e4cea0341579f12cb218f8",
+        textoEnlace: "🎧 Abrir lista en Spotify"
     },
 
 
     {
-        dia: 24, tipo: "carta", titulo: "Feliz Navidad ❤️",
-        contenido: `Y llegamos al último día del calendario.
+    dia: 24, tipo: "sorpresa", titulo: "Feliz Navidad ❤️",
+    contenido: `Y llegamos al último día del calendario.
 
 Espero que estas pequeñas sorpresas te hayan sacado alguna sonrisa, que hayas encontrado algún detalle que te haya gustado y que abrir una casilla cada día haya sido un momento agradable.
 
@@ -406,8 +452,45 @@ No quería hacer algo enorme ni perfecto, solo quería preparar algo que tuviera
 
 Gracias por formar parte de mis días durante este tiempo. Ojalá pases una Navidad preciosa con tu gente, que seguro que te quiere mucho.
 
-Y aunque me da pena que se acabe el calendario, me ha encantado prepararlo para tí y espero que te haya gustado.
+Y aunque me da pena que se acabe el calendario, me ha encantado prepararlo para ti y espero que te haya gustado.
 
-Feliz Navidad Antía ❤️`
+Feliz Navidad Antía ❤️
+
+Y ahora sí, aquí tienes tu último regalo. Espero que te guste tanto como me ha gustado preparártelo. ❤️`,
+
+    url: "https://themeplaza.art/item/161240",
+    textoEnlace: "🎁 Abrir el regalo final",
+
+    avisoAlternativo: {
+        titulo: "⚠️ AVISO: Abrir SOLO si no funciona la web",
+
+        introduccion: `Si has llegado hasta aquí porque el enlace no funciona o no has conseguido abrir el regalo, no te preocupes. Hay otra forma de conseguirlo. ❤️
+
+Te dejo dos alternativas:`,
+
+        textoQR: `**Opción 1: probar con el código QR**
+
+        Guarda o muestra esta imagen y prueba a escanearla desde la aplicación correspondiente de la consola.`,
+
+        qr: "assets/img/QR_dia_24_adviento.png",
+
+        textoDescarga: `**Opción 2: descarga manual**
+
+        Si lo anterior tampoco funciona, puedes descargar el archivo directamente, o solamente esperar hasta que el primer enlace funciona, pero parece que va para largo y no depende de mí.
+
+        1. Descarga el archivo ZIP desde el botón de abajo.
+        2. Apaga la consola y saca la tarjeta SD para conectarla al ordenador.
+        3. En la raíz de la tarjeta SD, busca una carpeta llamada "Themes". Si no existe, créala.
+        4. Copia dentro el archivo ZIP que has descargado. ¡No lo descomprimas!
+        5. Vuelve a poner la SD en la consola y abre Anemone3DS.
+        6. Selecciona el archivo. Pulsa A para abrir el menú de instalación y después pulsa arriba en la cruceta para instalarlo con su música.
+        7. Cuando termine, pulsa START para salir y vuelve al menú HOME.
+
+        ¡Y ya estaría! Espero que te guste. ❤️`,
+
+        descarga: "assets/Robe-Iniesta-by-Suanes-161240.zip",
+        textoDescarga: "⬇️ Descargar archivo",
+        nombreDescarga: "Robe-Iniesta-by-Suanes-161240.zip"
     }
+    },
 ];
