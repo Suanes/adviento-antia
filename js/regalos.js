@@ -448,11 +448,11 @@ parece que no te llama?
 
 Espero que estas pequeñas sorpresas te hayan sacado alguna sonrisa, que hayas encontrado algún detalle que te haya gustado y que abrir una casilla cada día haya sido un momento agradable.
 
-No quería hacer algo enorme ni perfecto, solo quería preparar algo que tuviera un poquito de nosotros, tus gustos, mis tonterías... Y muchas ganas de seguir descubriendo cosas.
+No quería hacer algo enorme ni perfecto, solo quería preparar algo que tuviera un poquito de nosotros, tus gustos, mis tonterías...
 
-Gracias por formar parte de mis días durante este tiempo. Ojalá pases una Navidad preciosa con tu gente, que seguro que te quiere mucho.
+Gracias por haber formado parte de mis días durante esta última parte del año. Ojalá pases una Navidad preciosa con tu gente, que seguro que te quiere mucho.
 
-Y aunque me da pena que se acabe el calendario, me ha encantado prepararlo para ti y espero que te haya gustado.
+Y aunque me da pena que se acabe el calendario, me ha encantado prepararlo para ti y espero que te haya gustado. Con sacarte una sonrisa se habrá cumplido mi propósito.
 
 Feliz Navidad Antía ❤️
 
