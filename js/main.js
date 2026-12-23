@@ -187,53 +187,82 @@ function agregarAvisoAlternativo(aviso) {
 
     const titulo = document.createElement("summary");
     titulo.textContent = aviso.titulo || "⚠️ Aviso";
-
     desplegable.appendChild(titulo);
 
     const cuerpo = document.createElement("div");
     cuerpo.className = "contenido-aviso-alternativo";
 
-    agregarParrafos(aviso.introduccion, "texto-aviso-alternativo");
-    cuerpo.appendChild(contenido.lastElementChild);
+    // Introducción
+    agregarTexto(aviso.introduccion);
 
-    if (aviso.textoQR) {
-        const textoQR = document.createElement("p");
-        textoQR.textContent = aviso.textoQR;
-        cuerpo.appendChild(textoQR);
+    function agregarTexto(texto) {
+        if (!texto) return;
+
+        const bloque = document.createElement("div");
+
+        String(texto).split(/\n\s*\n/).forEach(fragmento => {
+            if (!fragmento.trim()) return;
+
+            const parrafo = document.createElement("p");
+            parrafo.textContent = fragmento.trim();
+            bloque.appendChild(parrafo);
+        });
+
+        cuerpo.appendChild(bloque);
     }
+
+    // Código QR
+    if (aviso.tituloQR) {
+        const subtitulo = document.createElement("h4");
+        subtitulo.textContent = aviso.tituloQR;
+        cuerpo.appendChild(subtitulo);
+    }
+
+    agregarTexto(aviso.textoQR);
 
     if (aviso.qr) {
         const imagen = document.createElement("img");
         imagen.className = "media-regalo";
         imagen.src = aviso.qr;
-        imagen.alt = "Código QR";
+        imagen.alt = "Código QR del regalo";
         imagen.loading = "lazy";
         cuerpo.appendChild(imagen);
     }
 
-    if (aviso.textoDescarga) {
-        const instrucciones = document.createElement("div");
-        instrucciones.className = "texto-instrucciones-alternativas";
-
-        String(aviso.textoDescarga).split(/\n\s*\n/).forEach(fragmento => {
-            if (!fragmento.trim()) return;
-
-            const p = document.createElement("p");
-            p.textContent = fragmento.trim();
-            instrucciones.appendChild(p);
-        });
-
-        cuerpo.appendChild(instrucciones);
+    // Descarga manual
+    if (aviso.tituloDescarga) {
+        const subtitulo = document.createElement("h4");
+        subtitulo.textContent = aviso.tituloDescarga;
+        cuerpo.appendChild(subtitulo);
     }
 
+    agregarTexto(aviso.textoInstrucciones);
+
+    // Botón de descarga
     if (aviso.descarga) {
         const boton = document.createElement("a");
         boton.className = "boton-regalo";
         boton.href = aviso.descarga;
         boton.download = aviso.nombreDescarga || "regalo.zip";
-        boton.textContent = aviso.textoDescargaBoton || "⬇️ Descargar archivo";
+        boton.textContent = aviso.textoBotonDescarga || "⬇️ Descargar archivo";
         cuerpo.appendChild(boton);
     }
+
+    // Instrucciones numeradas
+    if (Array.isArray(aviso.instrucciones)) {
+        const lista = document.createElement("ol");
+
+        aviso.instrucciones.forEach(paso => {
+            const elemento = document.createElement("li");
+            elemento.textContent = paso;
+            lista.appendChild(elemento);
+        });
+
+        cuerpo.appendChild(lista);
+    }
+
+    // Despedida
+    agregarTexto(aviso.despedida);
 
     desplegable.appendChild(cuerpo);
     extra.appendChild(desplegable);
